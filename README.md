@@ -26,6 +26,7 @@ how far predictions move on an ordered scale, in which direction, and whether th
 | `ORDINAL_CIE_FINAL_results/camera_ready.py` | Computes the paper statistics from the stored predictions |
 | `ORDINAL_CIE_FINAL_results/camera_ready/` | Output of that script, one CSV file per table or figure |
 | `analysis/make_paper_assets.py` | Draws the figures and builds the table rows from these CSV files |
+| `REFERENCES.md` | The 28 references of the paper with links to each work |
 
 Model weights, training-set predictions and the original label files are not included. The file
 `manifests/artifact_manifest.csv` lists every file of the original run, so it also names those.
