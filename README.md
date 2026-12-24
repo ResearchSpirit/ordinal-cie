@@ -64,7 +64,7 @@ identifiers only. Obtain the data from the original sources and follow their ter
 
 | Dataset | Used | Split | Note |
 |---|---|---|---|
-| Adience | 17,516 faces | by subject | |
+| Adience | 17,516 faces | by Flickr account | No person appears in two splits. |
 | Aesthetics (Schifanella et al., 2015) | 12,779 of 15,686 photos | by photographer | Downloaded again from Flickr and checked against the photo ID. The others are deleted or no longer public. |
 | APTOS 2019 | all 3,662 labeled images | by duplicate group | No patient identifiers are available, so two eyes of one patient may be in different splits. |
 

@@ -153,7 +153,7 @@ def fig_age():
     ax.set_xticks(range(8), [f"{a.replace('-', '–')}\n{i}/{s}" for a, i, s in zip(ages, n.n, n.subjects)],
                   fontsize=7)
     ax.set(xlim=(-0.55, 7.55), ylim=(0, 23.5), ylabel="Harmful drift (%)")
-    ax.set_xlabel("True age group (images/subjects in the test set)", fontsize=8, labelpad=2)
+    ax.set_xlabel("True age group (images/Flickr accounts in the test set)", fontsize=8, labelpad=2)
     ax.grid(True, axis="y", color="#dddddd", lw=0.5)
     ax.set_axisbelow(True)
     ax.legend(loc="upper left", ncol=2, frameon=False, borderaxespad=0.1, handletextpad=0.3)
