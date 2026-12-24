@@ -1,0 +1,33 @@
+{
+  "signature": {
+    "dataset": "adience",
+    "dataset_hash": "7d369950f5f05b16",
+    "split_hash": "76d2e1e24d43bc48",
+    "condition": "ptq",
+    "head": "ce",
+    "seed": 42,
+    "split": "val",
+    "source_run_signature": "5689369c23ee",
+    "parent_fp32_signature": "03784318bfdb",
+    "model_impl_version": "1.1.0",
+    "quant_engine": "x86",
+    "backbone": "resnet18",
+    "image_size": 224,
+    "pred_tag": "",
+    "paper_mode": true,
+    "smoke_test": false
+  },
+  "signature_hash": "d3d1bd25e168",
+  "sample_id_hash": "24c477536fe46e52794d51001403de90e70d4f28a58bbfd255f05e09dc61961f",
+  "n_samples": 2612,
+  "n_groups": 23,
+  "margin_type": "adjacent-class confidence margin",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "created_at": "2026-09-09T07:55:29Z",
+  "source_run_dir": "compression/ptq/paper/adience__ce__seed42__5689369c23ee",
+  "source_run_signature": "5689369c23ee",
+  "source_checkpoint": "model_int8_state_dict.pt",
+  "checkpoint_sha256": "f07a0e7502cb083c59ed965753ab91ef2f9b4a887d9b86b066983feac2970606",
+  "parent_fp32_signature": "03784318bfdb"
+}

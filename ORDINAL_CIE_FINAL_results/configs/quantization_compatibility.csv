@@ -1,0 +1,4 @@
+head,K,fp32_state_dict_mb,int8_state_dict_mb,compression_x,quantized_modules,float_conv_left,mean_abs_logit_shift,torchscript,reload_max_diff
+ce,8,42.73,10.79,3.96,23,0,0.02683,False,0.0
+coral,8,42.71,10.79,3.96,23,0,0.0471,True,0.0
+corn,8,42.72,10.79,3.96,23,0,0.02997,False,0.0

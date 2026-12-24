@@ -1,0 +1,133 @@
+artifact,n_quantized_modules,n_int8_modules,n_qint8_tensors,n_float_conv2d_left,n_float_linear_left,engine,verified_at,evidence,source,run_dir,head
+ce/PTQ,23,23.0,20,0,0,x86,2026-12-24T02:32:58Z,,,,
+ce/QAT,23,23.0,20,0,0,x86,2026-12-24T02:32:59Z,,,,
+coral/PTQ,23,23.0,20,0,0,x86,2026-12-24T02:33:03Z,,,,
+coral/QAT,23,23.0,20,0,0,x86,2026-12-24T02:33:04Z,,,,
+corn/PTQ,23,23.0,20,0,0,x86,2026-12-24T02:33:08Z,,,,
+corn/QAT,23,23.0,20,0,0,x86,2026-12-24T02:33:08Z,,,,
+PTQ adience/ce/s42 [cached],23,,20,0,0,x86,2026-09-09T07:53:48Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__ce__seed42__5689369c23ee,ce
+PTQ adience/ce/s1337 [cached],23,,20,0,0,x86,2026-09-09T07:56:30Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__ce__seed1337__e77cd55ca187,ce
+PTQ adience/ce/s2026 [cached],23,,20,0,0,x86,2026-09-09T07:59:06Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__ce__seed2026__43ce80c524da,ce
+PTQ adience/coral/s42 [cached],23,,20,0,0,x86,2026-09-09T08:01:40Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__coral__seed42__ab5955796654,coral
+PTQ adience/coral/s1337 [cached],23,,20,0,0,x86,2026-09-09T08:04:12Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__coral__seed1337__d85f9c303091,coral
+PTQ adience/coral/s2026 [cached],23,,20,0,0,x86,2026-09-09T08:06:45Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__coral__seed2026__2cb313daa79a,coral
+PTQ adience/corn/s42 [cached],23,,20,0,0,x86,2026-09-09T08:09:16Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__corn__seed42__a11814dc0673,corn
+PTQ adience/corn/s1337 [cached],23,,20,0,0,x86,2026-09-09T08:11:45Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__corn__seed1337__32540d0eed78,corn
+PTQ adience/corn/s2026 [cached],23,,20,0,0,x86,2026-09-09T08:14:13Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__corn__seed2026__f7a10806922a,corn
+PTQ aesthetics/ce/s42,23,23.0,20,0,0,x86,2026-12-24T03:25:35Z,,,,
+PTQ aesthetics/ce/s1337,23,23.0,20,0,0,x86,2026-12-24T03:26:13Z,,,,
+PTQ aesthetics/ce/s2026,23,23.0,20,0,0,x86,2026-12-24T03:26:50Z,,,,
+PTQ aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T03:27:29Z,,,,
+PTQ aesthetics/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T03:28:07Z,,,,
+PTQ aesthetics/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T03:28:44Z,,,,
+PTQ aesthetics/corn/s42,23,23.0,20,0,0,x86,2026-12-24T03:29:22Z,,,,
+PTQ aesthetics/corn/s1337,23,23.0,20,0,0,x86,2026-12-24T03:30:00Z,,,,
+PTQ aesthetics/corn/s2026,23,23.0,20,0,0,x86,2026-12-24T03:30:37Z,,,,
+PTQ aptos/ce/s42,23,23.0,20,0,0,x86,2026-12-24T03:31:15Z,,,,
+PTQ aptos/ce/s1337,23,23.0,20,0,0,x86,2026-12-24T03:31:39Z,,,,
+PTQ aptos/ce/s2026,23,23.0,20,0,0,x86,2026-12-24T03:32:02Z,,,,
+PTQ aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T03:32:24Z,,,,
+PTQ aptos/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T03:32:48Z,,,,
+PTQ aptos/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T03:33:11Z,,,,
+PTQ aptos/corn/s42,23,23.0,20,0,0,x86,2026-12-24T03:33:34Z,,,,
+PTQ aptos/corn/s1337,23,23.0,20,0,0,x86,2026-12-24T03:33:57Z,,,,
+PTQ aptos/corn/s2026,23,23.0,20,0,0,x86,2026-12-24T03:34:19Z,,,,
+A0 standard QAT adience/ce/s42 [cached],23,,20,0,0,x86,2026-09-09T09:46:25Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__ce__seed42__2867791650bb,ce
+A0 standard QAT adience/ce/s1337 [cached],23,,20,0,0,x86,2026-09-09T09:52:08Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__ce__seed1337__2be75b33066b,ce
+A0 standard QAT adience/ce/s2026 [cached],23,,20,0,0,x86,2026-09-09T09:57:53Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__ce__seed2026__4ef17a1cca53,ce
+A0 standard QAT adience/coral/s42 [cached],23,,20,0,0,x86,2026-09-09T10:03:40Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__coral__seed42__ba55fbe434fb,coral
+A0 standard QAT adience/coral/s1337 [cached],23,,20,0,0,x86,2026-09-09T10:09:25Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__coral__seed1337__197a4162aee9,coral
+A0 standard QAT adience/coral/s2026 [cached],23,,20,0,0,x86,2026-09-09T10:15:12Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__coral__seed2026__6127b1b2bb3b,coral
+A0 standard QAT adience/corn/s42 [cached],23,,20,0,0,x86,2026-09-09T10:21:03Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__corn__seed42__21a473cdf584,corn
+A0 standard QAT adience/corn/s1337 [cached],23,,20,0,0,x86,2026-09-09T10:26:51Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__corn__seed1337__3146b8e79402,corn
+A0 standard QAT adience/corn/s2026 [cached],23,,20,0,0,x86,2026-09-09T10:32:44Z,implied: no float Conv2d or Linear survived conversion,stored_report,adience__corn__seed2026__11de73ed2e8d,corn
+A0 standard QAT aesthetics/ce/s42,23,23.0,20,0,0,x86,2026-12-24T03:57:14Z,,,,
+A0 standard QAT aesthetics/ce/s1337,23,23.0,20,0,0,x86,2026-12-24T04:00:30Z,,,,
+A0 standard QAT aesthetics/ce/s2026,23,23.0,20,0,0,x86,2026-12-24T04:03:46Z,,,,
+A0 standard QAT aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:07:03Z,,,,
+A0 standard QAT aesthetics/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T04:10:19Z,,,,
+A0 standard QAT aesthetics/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T04:13:35Z,,,,
+A0 standard QAT aesthetics/corn/s42,23,23.0,20,0,0,x86,2026-12-24T04:16:52Z,,,,
+A0 standard QAT aesthetics/corn/s1337,23,23.0,20,0,0,x86,2026-12-24T04:20:10Z,,,,
+A0 standard QAT aesthetics/corn/s2026,23,23.0,20,0,0,x86,2026-12-24T04:23:27Z,,,,
+A0 standard QAT aptos/ce/s42,23,23.0,20,0,0,x86,2026-12-24T04:24:51Z,,,,
+A0 standard QAT aptos/ce/s1337,23,23.0,20,0,0,x86,2026-12-24T04:25:59Z,,,,
+A0 standard QAT aptos/ce/s2026,23,23.0,20,0,0,x86,2026-12-24T04:27:06Z,,,,
+A0 standard QAT aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:28:13Z,,,,
+A0 standard QAT aptos/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T04:29:20Z,,,,
+A0 standard QAT aptos/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T04:30:29Z,,,,
+A0 standard QAT aptos/corn/s42,23,23.0,20,0,0,x86,2026-12-24T04:31:36Z,,,,
+A0 standard QAT aptos/corn/s1337,23,23.0,20,0,0,x86,2026-12-24T04:32:43Z,,,,
+A0 standard QAT aptos/corn/s2026,23,23.0,20,0,0,x86,2026-12-24T04:33:50Z,,,,
+A1 QAT + distance adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T05:51:56Z,direct strict count,stored_report,adience__coral__seed42__49c46d99ea56,coral
+A1 QAT + distance adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T05:57:45Z,direct strict count,stored_report,adience__coral__seed42__1e0730a4e92d,coral
+A3 full ODG-QAT adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T06:04:49Z,direct strict count,stored_report,adience__coral__seed42__af6e52aac068,coral
+A3 full ODG-QAT adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T06:11:40Z,direct strict count,stored_report,adience__coral__seed42__180370e295d8,coral
+A3 full ODG-QAT adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T06:18:24Z,direct strict count,stored_report,adience__coral__seed42__82443044c51e,coral
+A3 full ODG-QAT adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T06:25:07Z,direct strict count,stored_report,adience__coral__seed42__bf71d67dae36,coral
+A1 QAT + distance aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:38:15Z,,,,
+A1 QAT + distance aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:41:30Z,,,,
+A3 full ODG-QAT aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:45:28Z,,,,
+A3 full ODG-QAT aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:49:13Z,,,,
+A3 full ODG-QAT aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:52:59Z,,,,
+A3 full ODG-QAT aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:56:46Z,,,,
+A1 QAT + distance aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:58:09Z,,,,
+A1 QAT + distance aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T04:59:17Z,,,,
+A3 full ODG-QAT aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T05:00:39Z,,,,
+A3 full ODG-QAT aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T05:01:55Z,,,,
+A3 full ODG-QAT aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T05:03:13Z,,,,
+A3 full ODG-QAT aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T05:04:30Z,,,,
+A1 QAT + distance adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T05:51:56Z,direct strict count,stored_report,adience__coral__seed42__49c46d99ea56,coral
+A1 QAT + distance adience/coral/s1337 [cached],23,23.0,20,0,0,x86,2026-09-10T07:18:15Z,direct strict count,stored_report,adience__coral__seed1337__c6eabcd8cc2b,coral
+A1 QAT + distance adience/coral/s2026 [cached],23,23.0,20,0,0,x86,2026-09-10T07:24:31Z,direct strict count,stored_report,adience__coral__seed2026__6610c3040459,coral
+A2 QAT + margin guard adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T07:31:27Z,direct strict count,stored_report,adience__coral__seed42__352be710b12e,coral
+A2 QAT + margin guard adience/coral/s1337 [cached],23,23.0,20,0,0,x86,2026-09-10T07:38:40Z,direct strict count,stored_report,adience__coral__seed1337__31d7402994d6,coral
+A2 QAT + margin guard adience/coral/s2026 [cached],23,23.0,20,0,0,x86,2026-09-10T07:45:54Z,direct strict count,stored_report,adience__coral__seed2026__b27ed4236213,coral
+A3 full ODG-QAT adience/coral/s42 [cached],23,23.0,20,0,0,x86,2026-09-10T06:18:24Z,direct strict count,stored_report,adience__coral__seed42__82443044c51e,coral
+A3 full ODG-QAT adience/coral/s1337 [cached],23,23.0,20,0,0,x86,2026-09-10T07:54:18Z,direct strict count,stored_report,adience__coral__seed1337__f7b5e260f695,coral
+A3 full ODG-QAT adience/coral/s2026 [cached],23,23.0,20,0,0,x86,2026-09-10T08:01:07Z,direct strict count,stored_report,adience__coral__seed2026__7160eeffcc86,coral
+A1 QAT + distance aesthetics/coral/s42 [cached],23,23.0,20,0,0,x86,2026-12-24T04:38:15Z,direct strict count,stored_report,aesthetics__coral__seed42__0fb893b8c535,coral
+A1 QAT + distance aesthetics/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T05:09:43Z,,,,
+A1 QAT + distance aesthetics/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T05:12:59Z,,,,
+A2 QAT + margin guard aesthetics/coral/s42,23,23.0,20,0,0,x86,2026-12-24T05:16:38Z,,,,
+A2 QAT + margin guard aesthetics/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T05:20:28Z,,,,
+A2 QAT + margin guard aesthetics/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T05:24:19Z,,,,
+A3 full ODG-QAT aesthetics/coral/s42 [cached],23,23.0,20,0,0,x86,2026-12-24T04:49:13Z,direct strict count,stored_report,aesthetics__coral__seed42__d91a7c81b4b9,coral
+A3 full ODG-QAT aesthetics/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T05:28:21Z,,,,
+A3 full ODG-QAT aesthetics/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T05:32:01Z,,,,
+A1 QAT + distance aptos/coral/s42 [cached],23,23.0,20,0,0,x86,2026-12-24T04:59:17Z,direct strict count,stored_report,aptos__coral__seed42__4fa4d73f76e1,coral
+A1 QAT + distance aptos/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T05:33:30Z,,,,
+A1 QAT + distance aptos/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T05:34:37Z,,,,
+A2 QAT + margin guard aptos/coral/s42,23,23.0,20,0,0,x86,2026-12-24T05:35:54Z,,,,
+A2 QAT + margin guard aptos/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T05:37:12Z,,,,
+A2 QAT + margin guard aptos/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T05:38:31Z,,,,
+A3 full ODG-QAT aptos/coral/s42 [cached],23,23.0,20,0,0,x86,2026-12-24T05:03:13Z,direct strict count,stored_report,aptos__coral__seed42__c9aa5104d6fd,coral
+A3 full ODG-QAT aptos/coral/s1337,23,23.0,20,0,0,x86,2026-12-24T05:39:53Z,,,,
+A3 full ODG-QAT aptos/coral/s2026,23,23.0,20,0,0,x86,2026-12-24T05:41:07Z,,,,
+bench ptq adience/ce,23,23.0,20,0,0,x86,2026-12-24T06:29:04Z,,,,
+bench qat_a0 adience/ce,23,23.0,20,0,0,x86,2026-12-24T06:29:22Z,,,,
+bench ptq adience/coral,23,23.0,20,0,0,x86,2026-12-24T06:30:07Z,,,,
+bench qat_a0 adience/coral,23,23.0,20,0,0,x86,2026-12-24T06:30:25Z,,,,
+bench qat_a1 adience/coral,23,23.0,20,0,0,x86,2026-12-24T06:30:44Z,,,,
+bench qat_a2 adience/coral,23,23.0,20,0,0,x86,2026-12-24T06:31:02Z,,,,
+bench odg_qat adience/coral,23,23.0,20,0,0,x86,2026-12-24T06:31:21Z,,,,
+bench ptq adience/corn,23,23.0,20,0,0,x86,2026-12-24T06:32:06Z,,,,
+bench qat_a0 adience/corn,23,23.0,20,0,0,x86,2026-12-24T06:32:25Z,,,,
+bench ptq aesthetics/ce,23,23.0,20,0,0,x86,2026-12-24T06:33:10Z,,,,
+bench qat_a0 aesthetics/ce,23,23.0,20,0,0,x86,2026-12-24T06:33:30Z,,,,
+bench ptq aesthetics/coral,23,23.0,20,0,0,x86,2026-12-24T06:34:14Z,,,,
+bench qat_a0 aesthetics/coral,23,23.0,20,0,0,x86,2026-12-24T06:34:33Z,,,,
+bench qat_a1 aesthetics/coral,23,23.0,20,0,0,x86,2026-12-24T06:34:52Z,,,,
+bench qat_a2 aesthetics/coral,23,23.0,20,0,0,x86,2026-12-24T06:35:10Z,,,,
+bench odg_qat aesthetics/coral,23,23.0,20,0,0,x86,2026-12-24T06:35:29Z,,,,
+bench ptq aesthetics/corn,23,23.0,20,0,0,x86,2026-12-24T06:36:14Z,,,,
+bench qat_a0 aesthetics/corn,23,23.0,20,0,0,x86,2026-12-24T06:36:33Z,,,,
+bench ptq aptos/ce,23,23.0,20,0,0,x86,2026-12-24T06:37:18Z,,,,
+bench qat_a0 aptos/ce,23,23.0,20,0,0,x86,2026-12-24T06:37:37Z,,,,
+bench ptq aptos/coral,23,23.0,20,0,0,x86,2026-12-24T06:38:22Z,,,,
+bench qat_a0 aptos/coral,23,23.0,20,0,0,x86,2026-12-24T06:38:40Z,,,,
+bench qat_a1 aptos/coral,23,23.0,20,0,0,x86,2026-12-24T06:38:59Z,,,,
+bench qat_a2 aptos/coral,23,23.0,20,0,0,x86,2026-12-24T06:39:18Z,,,,
+bench odg_qat aptos/coral,23,23.0,20,0,0,x86,2026-12-24T06:39:36Z,,,,
+bench ptq aptos/corn,23,23.0,20,0,0,x86,2026-12-24T06:40:21Z,,,,
+bench qat_a0 aptos/corn,23,23.0,20,0,0,x86,2026-12-24T06:40:40Z,,,,

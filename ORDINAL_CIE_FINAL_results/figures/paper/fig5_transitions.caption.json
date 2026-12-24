@@ -1,0 +1,14 @@
+{
+  "figure": "fig5_transitions",
+  "png": "fig5_transitions.png",
+  "pdf": "fig5_transitions.pdf",
+  "caption": "Row-normalised transition matrices. Off-diagonal mass below the diagonal is downward drift; above it, upward drift.",
+  "purpose": "Grade-to-grade transition matrices: where the displaced predictions actually went.",
+  "source_table": "metrics/per_grade/",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T06:41:18Z"
+}

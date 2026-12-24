@@ -1,0 +1,14 @@
+{
+  "figure": "fig2_class_distributions",
+  "png": "fig2_class_distributions.png",
+  "pdf": "fig2_class_distributions.pdf",
+  "caption": "Class distribution per ordinal domain, stacked by split, with the training-majority grade marked.",
+  "purpose": "Per-dataset ordinal class imbalance, the study variable behind RQ2's class-frequency term.",
+  "source_table": "tables/csv/table1_datasets_protocol.csv",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T02:27:44Z"
+}

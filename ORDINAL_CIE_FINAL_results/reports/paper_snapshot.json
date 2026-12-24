@@ -1,0 +1,173 @@
+{
+  "project": "ORDINAL-CIE",
+  "version": "2.0.0",
+  "run_mode": "PAPER",
+  "paper_run_id": "f75fd440f553168a",
+  "generated_at": "2026-12-24T06:42:06Z",
+  "config_hash": "637c06308f5c",
+  "training_config_hash": "fc43d8e24d9b",
+  "model_impl_version": "1.1.0",
+  "quant_engine": "x86",
+  "backbone": "resnet18",
+  "pretrained_used": true,
+  "image_size": 224,
+  "torch_version": "2.11.0+cu128",
+  "torchvision_version": "0.26.0+cu128",
+  "datasets": [
+    "adience",
+    "aesthetics",
+    "aptos"
+  ],
+  "dataset_hashes": {
+    "adience": "7d369950f5f05b16",
+    "aesthetics": "28e06078cd6ba54e",
+    "aptos": "5d182d6bff39e636"
+  },
+  "split_hashes": {
+    "adience": "76d2e1e24d43bc48",
+    "aesthetics": "2e8bdb1c34746103",
+    "aptos": "d61dcbc3aa3391bd"
+  },
+  "n_samples": {
+    "adience": 17516,
+    "aesthetics": 12779,
+    "aptos": 3662
+  },
+  "cluster_units": {
+    "adience": "user_id",
+    "aesthetics": "owner",
+    "aptos": "duplicate_group"
+  },
+  "seeds": [
+    42,
+    1337,
+    2026
+  ],
+  "heads": [
+    "ce",
+    "coral",
+    "corn"
+  ],
+  "primary_head": "coral",
+  "conditions_run": [
+    "fp32",
+    "fp32_ft",
+    "odg_qat",
+    "ptq",
+    "qat_a0",
+    "qat_a1",
+    "qat_a2"
+  ],
+  "selected_odg_hparams": {
+    "adience__coral": {
+      "lambda_d": 0.5,
+      "lambda_g": 1.0,
+      "tau_scale": 0.5,
+      "gamma": 1.0,
+      "stage2_status": "ok"
+    },
+    "aesthetics__coral": {
+      "lambda_d": 0.5,
+      "lambda_g": 0.5,
+      "tau_scale": 1.0,
+      "gamma": 1.0,
+      "stage2_status": "ok"
+    },
+    "aptos__coral": {
+      "lambda_d": 1.0,
+      "lambda_g": 1.0,
+      "tau_scale": 0.5,
+      "gamma": 1.0,
+      "stage2_status": "no_eligible_candidate"
+    }
+  },
+  "pre_specified_thresholds": {
+    "qwk_noninferiority_margin": 0.01,
+    "min_harmful_drift_reduction": 0.01,
+    "min_ocie_effect": 0.005,
+    "min_sdi_effect": 0.005,
+    "min_mai_effect": 0.005,
+    "qwk_retention_high": 0.98,
+    "holm_alpha": 0.05,
+    "confidence_level": 0.95,
+    "n_bootstrap": 10000,
+    "n_permutation": 10000,
+    "primary_performance_criterion": "Delta QWK = QWK(compressed) - QWK(FP32) with a cluster-bootstrap CI, judged against the non-inferiority margin. QWK retention ratio is reported as a DESCRIPTIVE statistic only.",
+    "multi_seed_strategy": "Option A: per-sample seed averaging + cluster bootstrap over leakage-control groups; between-seed SD reported separately",
+    "holm_families": "RQ1, RQ2 and RQ3 are corrected as three separate families; they are never pooled into one family and never left uncorrected",
+    "camera_ready_plan": {
+      "informed_by_version_1": true,
+      "sensitivity_ocie_thresholds": [
+        0.0025,
+        0.005,
+        0.0075,
+        0.01,
+        0.015,
+        0.02
+      ],
+      "sensitivity_qwk_margins": [
+        0.005,
+        0.01,
+        0.015,
+        0.02,
+        0.03
+      ],
+      "rq2_model": "logit of H_i > 0, one row per image and seed; standardized log margin, log class frequency, confidence, edge grade and FP32 error; errors clustered on the split group; Holm over the margin and frequency coefficients",
+      "subgroups": "harmful drift by true age group (Adience)",
+      "transitions": "FP32 to INT8 grade counts (APTOS)",
+      "control": "QAT minus FP32 fine-tuning control for every dataset and head",
+      "code_sha256": "76f405313ccaa5f2b5a469628572528ada0926cd21aa1a6c36d5572aca48bc7a"
+    },
+    "rq3_verdict_rule": "conjunction: harmful-drift reduction meaningful AND significant AND QWK non-inferior AND deployment size parity"
+  },
+  "final_protocol_sha256": "d46fbb5cd8c3534a48b3b36f08dcd5f9a890b982f4b69baab8ab1428acc14ec3",
+  "decision_rule_hash": "af5148cfb5a511dc",
+  "paper_scope": {
+    "RQ1": true,
+    "RQ2": true,
+    "RQ3": true
+  },
+  "paper_scope_label": "RQ1+RQ2+RQ3",
+  "research_questions_not_evaluated": [],
+  "final_test_unlocked_at": "2026-12-24T05:41:15Z",
+  "artifact_manifest_sha256": "f9ad09d499dd7126ef16a681b9670f06b6c1bee08ea11917fd26ec5114d5a1b3",
+  "n_artifacts": 985,
+  "n_claims": 185,
+  "claim_status_counts": {
+    "SUPPORTED": 79,
+    "INCONCLUSIVE": 54,
+    "NOT SUPPORTED": 35,
+    "PARTIALLY SUPPORTED": 16,
+    "NON_INFERIOR": 1
+  },
+  "final_summary_sha256": "d68bd621ed9a019c98de09d1a1e3899f11df6b5e0ca61447671f95bc656d51f1",
+  "provisional": false,
+  "identity_fields": [
+    "project",
+    "version",
+    "run_mode",
+    "config_hash",
+    "training_config_hash",
+    "model_impl_version",
+    "quant_engine",
+    "backbone",
+    "pretrained_used",
+    "image_size",
+    "torch_version",
+    "torchvision_version",
+    "datasets",
+    "dataset_hashes",
+    "split_hashes",
+    "n_samples",
+    "cluster_units",
+    "seeds",
+    "heads",
+    "primary_head",
+    "conditions_run",
+    "selected_odg_hparams",
+    "pre_specified_thresholds",
+    "final_protocol_sha256",
+    "decision_rule_hash",
+    "paper_scope"
+  ]
+}

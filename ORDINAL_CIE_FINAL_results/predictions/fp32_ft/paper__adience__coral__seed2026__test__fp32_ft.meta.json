@@ -1,0 +1,33 @@
+{
+  "signature": {
+    "dataset": "adience",
+    "dataset_hash": "7d369950f5f05b16",
+    "split_hash": "76d2e1e24d43bc48",
+    "condition": "fp32_ft",
+    "head": "coral",
+    "seed": 2026,
+    "split": "test",
+    "source_run_signature": "2e4422b21c80",
+    "parent_fp32_signature": "b9cd4eeb2b4f",
+    "model_impl_version": "1.1.0",
+    "quant_engine": "x86",
+    "backbone": "resnet18",
+    "image_size": 224,
+    "pred_tag": "",
+    "paper_mode": true,
+    "smoke_test": false
+  },
+  "signature_hash": "6f6bddd38dc7",
+  "sample_id_hash": "3a0ae3dcf6683dac2aec1ccdcf80e4017b40f0986549886d86ee74cc74d023bd",
+  "n_samples": 3514,
+  "n_groups": 32,
+  "margin_type": "ordinal decision margin",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "created_at": "2026-12-24T05:43:48Z",
+  "source_run_dir": "models/finetune_control/paper/adience__coral__seed2026__2e4422b21c80",
+  "source_run_signature": "2e4422b21c80",
+  "source_checkpoint": "best_model.pt",
+  "checkpoint_sha256": "2070e4ff76034da002ad769756a67958ff76115a79148210517b425ed7bf01a0",
+  "parent_fp32_signature": "b9cd4eeb2b4f"
+}

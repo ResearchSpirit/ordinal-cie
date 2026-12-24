@@ -1,0 +1,204 @@
+{
+  "project": "ORDINAL-CIE",
+  "version": "2.0.0",
+  "run_mode": "PAPER",
+  "config_hash": "637c06308f5c",
+  "decision_config_hash": "55f082512982",
+  "training_config_hash": "fc43d8e24d9b",
+  "model_impl_version": "1.1.0",
+  "quant_engine": "x86",
+  "backbone": "resnet18",
+  "image_size": 224,
+  "heads": [
+    "ce",
+    "coral",
+    "corn"
+  ],
+  "primary_head": "coral",
+  "seeds": [
+    42,
+    1337,
+    2026
+  ],
+  "datasets": [
+    "adience",
+    "aesthetics",
+    "aptos"
+  ],
+  "dataset_hashes": {
+    "adience": "7d369950f5f05b16",
+    "aesthetics": "28e06078cd6ba54e",
+    "aptos": "5d182d6bff39e636"
+  },
+  "split_hashes": {
+    "adience": "76d2e1e24d43bc48",
+    "aesthetics": "2e8bdb1c34746103",
+    "aptos": "d61dcbc3aa3391bd"
+  },
+  "cluster_definition": {
+    "adience": {
+      "dataset": "adience",
+      "cluster_unit": "user_id",
+      "natural_grouping": true,
+      "n_samples": 17516,
+      "n_clusters": 163,
+      "mean_cluster_size": 107.46,
+      "max_cluster_size": 741,
+      "note": "resampling unit for every cluster bootstrap and every cluster sign-flip permutation test"
+    },
+    "aesthetics": {
+      "dataset": "aesthetics",
+      "cluster_unit": "owner",
+      "natural_grouping": true,
+      "n_samples": 12779,
+      "n_clusters": 5331,
+      "mean_cluster_size": 2.397,
+      "max_cluster_size": 425,
+      "note": "resampling unit for every cluster bootstrap and every cluster sign-flip permutation test"
+    },
+    "aptos": {
+      "dataset": "aptos",
+      "cluster_unit": "duplicate_group",
+      "natural_grouping": true,
+      "n_samples": 3662,
+      "n_clusters": 3523,
+      "mean_cluster_size": 1.039,
+      "max_cluster_size": 4,
+      "note": "resampling unit for every cluster bootstrap and every cluster sign-flip permutation test"
+    }
+  },
+  "conditions": {
+    "ptq": true,
+    "standard_qat": true,
+    "odg_qat": true,
+    "fp32_extra_finetune_control": true,
+    "ablation_arms": [
+      "qat_a1",
+      "qat_a2",
+      "odg_qat"
+    ]
+  },
+  "selected_odg_hparams": {
+    "adience__coral": {
+      "lambda_d": 0.5,
+      "lambda_g": 1.0,
+      "tau_scale": 0.5,
+      "gamma": 1.0,
+      "selection_seed": 42,
+      "reference_val_qwk": 0.8724172443727771,
+      "noninferiority_margin": 0.01,
+      "selected_val_qwk": 0.8751648000121862,
+      "selected_val_harmful_drift": 0.11715160796324656,
+      "selected_val_ocie": 0.032706191205425506,
+      "stage1_status": "ok",
+      "stage2_status": "ok",
+      "n_candidates": 6
+    },
+    "aesthetics__coral": {
+      "lambda_d": 0.5,
+      "lambda_g": 0.5,
+      "tau_scale": 1.0,
+      "gamma": 1.0,
+      "selection_seed": 42,
+      "reference_val_qwk": 0.43776438888791547,
+      "noninferiority_margin": 0.01,
+      "selected_val_qwk": 0.44048966420210434,
+      "selected_val_harmful_drift": 0.1394901394901395,
+      "selected_val_ocie": 0.05303030303030303,
+      "stage1_status": "ok",
+      "stage2_status": "ok",
+      "n_candidates": 6
+    },
+    "aptos__coral": {
+      "lambda_d": 1.0,
+      "lambda_g": 1.0,
+      "tau_scale": 0.5,
+      "gamma": 1.0,
+      "selection_seed": 42,
+      "reference_val_qwk": 0.8403926192133411,
+      "noninferiority_margin": 0.01,
+      "selected_val_qwk": 0.829507043880204,
+      "selected_val_harmful_drift": 0.09289617486338798,
+      "selected_val_ocie": 0.03506375227686703,
+      "stage1_status": "ok",
+      "stage2_status": "no_eligible_candidate",
+      "n_candidates": 6
+    }
+  },
+  "odg_selection_protocol": {
+    "split_used": "validation",
+    "seed_used": 42,
+    "reference_condition": "qat_a0",
+    "rule": "lexicographic: among candidates whose validation QWK is within the non-inferiority margin of standard QAT, minimise harmful-drift rate, then O-CIE, then total regularisation strength",
+    "grids": {
+      "lambda_d": [
+        0.5,
+        1.0
+      ],
+      "lambda_g": [
+        0.5,
+        1.0
+      ],
+      "tau_scale": [
+        0.5,
+        1.0
+      ]
+    }
+  },
+  "pre_specified_rules": {
+    "qwk_noninferiority_margin": 0.01,
+    "min_harmful_drift_reduction": 0.01,
+    "min_ocie_effect": 0.005,
+    "min_sdi_effect": 0.005,
+    "min_mai_effect": 0.005,
+    "qwk_retention_high": 0.98,
+    "holm_alpha": 0.05,
+    "confidence_level": 0.95,
+    "n_bootstrap": 10000,
+    "n_permutation": 10000,
+    "primary_performance_criterion": "Delta QWK = QWK(compressed) - QWK(FP32) with a cluster-bootstrap CI, judged against the non-inferiority margin. QWK retention ratio is reported as a DESCRIPTIVE statistic only.",
+    "multi_seed_strategy": "Option A: per-sample seed averaging + cluster bootstrap over leakage-control groups; between-seed SD reported separately",
+    "holm_families": "RQ1, RQ2 and RQ3 are corrected as three separate families; they are never pooled into one family and never left uncorrected",
+    "camera_ready_plan": {
+      "informed_by_version_1": true,
+      "sensitivity_ocie_thresholds": [
+        0.0025,
+        0.005,
+        0.0075,
+        0.01,
+        0.015,
+        0.02
+      ],
+      "sensitivity_qwk_margins": [
+        0.005,
+        0.01,
+        0.015,
+        0.02,
+        0.03
+      ],
+      "rq2_model": "logit of H_i > 0, one row per image and seed; standardized log margin, log class frequency, confidence, edge grade and FP32 error; errors clustered on the split group; Holm over the margin and frequency coefficients",
+      "subgroups": "harmful drift by true age group (Adience)",
+      "transitions": "FP32 to INT8 grade counts (APTOS)",
+      "control": "QAT minus FP32 fine-tuning control for every dataset and head",
+      "code_sha256": "76f405313ccaa5f2b5a469628572528ada0926cd21aa1a6c36d5572aca48bc7a"
+    },
+    "rq3_verdict_rule": "conjunction: harmful-drift reduction meaningful AND significant AND QWK non-inferior AND deployment size parity"
+  },
+  "calibration": {
+    "adience": {
+      "n": 512,
+      "ids_hash": "8b939469a71e49362defaf5e6e620b9134f82193b039a855981f73fdd696bfb9",
+      "source_split": "train"
+    },
+    "aesthetics": {
+      "n": 512,
+      "ids_hash": "17e8840b175eedc9127f8b26ac496d7d39488e3420f3f1580b9abc34d86c0499",
+      "source_split": "train"
+    },
+    "aptos": {
+      "n": 512,
+      "ids_hash": "8c36b4ada658a8e87ab1a7e39e11d92d1778efb568b09f58fb911f7d16e4f62c",
+      "source_split": "train"
+    }
+  }
+}

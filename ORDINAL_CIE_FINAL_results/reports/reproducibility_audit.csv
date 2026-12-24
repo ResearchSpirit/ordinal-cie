@@ -1,0 +1,111 @@
+section,item,ok,detail,mandatory
+DATA,adience: present with provenance,True,reused cached metadata (17516 rows),True
+DATA,adience: dataset hash recorded,True,7d369950f5f05b16,True
+DATA,adience: split frozen and hashed,True,76d2e1e24d43bc48,True
+DATA,adience: no group crosses splits,True,0 leaking groups,True
+DATA,adience: calibration ids are TRAIN-only,True,512 calibration images,True
+DATA,adience: majority grade from TRAIN only,True,m = 4,True
+DATA,adience: not a synthetic proxy in PAPER_MODE,True,,True
+DATA,aesthetics: present with provenance,True,"12779 images from labels.csv; 5331 duplicate-safe groups; rebuilt 12779 images from Flickr (81.5% coverage, 5332 owners)",True
+DATA,aesthetics: dataset hash recorded,True,28e06078cd6ba54e,True
+DATA,aesthetics: split frozen and hashed,True,2e8bdb1c34746103,True
+DATA,aesthetics: no group crosses splits,True,0 leaking groups,True
+DATA,aesthetics: calibration ids are TRAIN-only,True,512 calibration images,True
+DATA,aesthetics: majority grade from TRAIN only,True,m = 2,True
+DATA,aesthetics: not a synthetic proxy in PAPER_MODE,True,,True
+DATA,aesthetics: reconstruction coverage clears the paper gate,True,81.5% of 15686 annotated photos recovered (gate 75%),True
+DATA,aesthetics: rebuild provenance recorded for the paper,True,data/manifests/aesthetics_provenance.json,True
+DATA,aptos: present with provenance,True,3662 labelled training images; 3523 duplicate-safe groups,True
+DATA,aptos: dataset hash recorded,True,5d182d6bff39e636,True
+DATA,aptos: split frozen and hashed,True,d61dcbc3aa3391bd,True
+DATA,aptos: no group crosses splits,True,0 leaking groups,True
+DATA,aptos: calibration ids are TRAIN-only,True,512 calibration images,True
+DATA,aptos: majority grade from TRAIN only,True,m = 0,True
+DATA,aptos: not a synthetic proxy in PAPER_MODE,True,,True
+FP32,every dataset x head x seed trained,True,27/27,True
+FP32,extra-finetune control complete,True,27/27,True
+COMPRESSION,ptq runs complete,True,27/27,True
+COMPRESSION,qat_a0 runs complete,True,27/27,True
+COMPRESSION,qat_a1 runs complete,True,9/9,True
+COMPRESSION,qat_a2 runs complete,True,9/9,True
+COMPRESSION,odg_qat runs complete,True,9/9,True
+COMPRESSION,ODG hyper-parameters selected on VALIDATION only,True,"3 selections, seed 42",True
+COMPRESSION,every converted artifact verified as real INT8,True,"81 artifacts, min quantized modules = 23",True
+COMPRESSION,no residual float Conv2d or Linear in any converted artifact,True,81/81 artifacts carry the full check,True
+COMPRESSION,INT8 verification stored for every compressed artifact,True,"132 records -> metrics/aggregate/int8_verification_log.csv; 114 backed by the direct strict module count, the rest by 'no float Conv2d or Linear survived conversion'",True
+COMPRESSION,every compressed artifact records its FP32 parent signature,True,81/81 with lineage,True
+COMPRESSION,benchmarked artifacts re-verified as INT8 at benchmark time,True,27 verified rows,True
+PROTOCOL,final protocol frozen and hashed,True,sha256 d46fbb5cd8c3534a,True
+PROTOCOL,test unlocked only AFTER the protocol freeze,True,unlocked at 2026-12-24T05:41:15Z,True
+PROTOCOL,ODG hyper-parameters recorded in the frozen protocol,True,3 selections,True
+PROTOCOL,no dataset provenance placeholder,True,"adience=ok, aesthetics=ok, aptos=ok",True
+PROTOCOL,no credentials inside the research artifact tree,True,configs/ is hashed into the artifact manifest and shipped with results,True
+PROTOCOL,pre-specified thresholds fixed before the test unlock,True,hashed in final_protocol.json (15 rules),True
+PROTOCOL,frozen protocol still describes the executed run,True,protocol content and file hash unchanged since the freeze,True
+PROTOCOL,every test prediction was produced under this experiment's data and code,True,"135/135 test prediction(s) match the frozen dataset hashes, split hashes, model implementation, backbone and quantization engine",True
+PROTOCOL,protocol file identical to the previous freeze,False,"0 pre-existing test file(s); previous protocol None, now d46fbb5cd8c3534a  - informational: the decision rules and the artifacts are checked separately",False
+PROTOCOL,decision rules identical at every freeze in this output directory,True,hash af5148cfb5a511dc across 1 freeze(s),True
+PROTOCOL,evidence present for every research question in the declared scope,True,"scope RQ1+RQ2+RQ3: RQ1=108 tests, RQ2=378 coefficients, RQ3=9 comparisons",True
+PROTOCOL,RQ3 (the mitigation) evaluated,True,ODG-QAT ablation A0-A3 present,False
+PROTOCOL,dataset set matches the lock fixed before the run,True,"lock=['adience', 'aesthetics', 'aptos']  active=['adience', 'aesthetics', 'aptos']",True
+PREDICTIONS,FP32 test predictions stored,True,27 runs,True
+PREDICTIONS,every prediction file has a provenance sidecar,True,279/279 'paper__' files with .meta.json,True
+PREDICTIONS,every prediction names the checkpoint that produced it,True,0 without a source signature,True
+PREDICTIONS,every compressed prediction names its FP32 parent,True,0 without a parent signature,True
+PREDICTIONS,no provisional predictions used,True,0 provisional of 279 'paper__' file(s),True
+PREDICTIONS,compressed predictions verified against their FP32 parent,True,"108 pairs checked, 0 violations",True
+PREDICTIONS,EVERY compressed prediction has an exact FP32 parent (no unverifiable cell),True,108/108 pairs verifiable (100.0% coverage),True
+PREDICTIONS,all checkpoints match the hash recorded when their run finished,True,447/447 verified,True
+PREDICTIONS,per-sample pairing verified for every comparison,True,compare_fp32_vs_compressed asserts sample_id and y_true alignment on every call,True
+PREDICTIONS,no NaN in per-sample drift quantities,True,,True
+PREDICTIONS,predictions within 0..K-1,True,,True
+RQ1,O-CIE / SDI / MAI / harmful drift estimated,True,108 tests,True
+RQ1,aggregate performance reported beside drift,True,36 rows,True
+RQ1,MAI/SDI degeneracy checked,True,2/3 datasets give independent MAI evidence,True
+RQ2,margin and class-frequency vulnerability models fitted,True,21 fits,True
+RQ2,margin vulnerability curve computed,True,210 bins,True
+RQ3,ODG ablation A0-A3 present,True,12 rows,True
+RQ3,paired ODG vs standard-QAT statistics,True,9 comparisons,True
+RQ3,efficiency benchmarked,True,36 models,True
+RQ3,deployment parity verified,True,size parity vs standard QAT,True
+STATISTICS,bootstrap CIs computed,True,10000 replicates,True
+STATISTICS,"p-values come from the permutation null, not the bootstrap",True,10000 cluster sign-flips,True
+STATISTICS,O-CIE carries no p-value by design,True,estimate + CI + practical threshold only,True
+STATISTICS,aggregate performance judged by Delta QWK non-inferiority,True,"27 configurations, margin 0.01",True
+STATISTICS,dissociation reported at two evidential levels,True,9 statistically supported of 27,True
+STATISTICS,cluster definition recorded with every result,True,"adience=user_id, aesthetics=owner, aptos=duplicate_group",True
+STATISTICS,RQ2 margin association tested against its own controls,True,"SIGN FLIPS UNDER CONTROLS, SIGN-STABLE, STABLE",True
+STATISTICS,multiple-comparison correction applied per RQ family,True,"Holm, alpha=0.05",True
+STATISTICS,Holm corrections complete (no uncorrected p is reported as a finding),True,RQ1 and RQ2 families both corrected,True
+STATISTICS,non-inferiority margin fixed before test evaluation,True,margin 0.01 is inside CONFIG_HASH 637c06308f5c,True
+STATISTICS,multi-seed handled without pseudo-replication,True,"Option A: per-sample seed averaging, cluster bootstrap over groups",True
+PAPER ARTIFACTS,table1_datasets_protocol.csv,True,,True
+PAPER ARTIFACTS,table2_main_results.csv,True,,True
+PAPER ARTIFACTS,table3_per_grade.csv,True,,True
+PAPER ARTIFACTS,table4_rq2_vulnerability.csv,True,,True
+PAPER ARTIFACTS,table5_odg_ablation.csv,True,,True
+PAPER ARTIFACTS,table6_efficiency.csv,True,,True
+PAPER ARTIFACTS,table7_claim_map.csv,True,,True
+PAPER ARTIFACTS,fig1_concept.png,True,,True
+PAPER ARTIFACTS,fig2_class_distributions.png,True,,True
+PAPER ARTIFACTS,fig3_retention_vs_drift.png,True,,True
+PAPER ARTIFACTS,fig4a_sdi_forest.png,True,,True
+PAPER ARTIFACTS,fig5_transitions.png,True,,True
+PAPER ARTIFACTS,fig6_margin_vulnerability.png,True,,True
+PAPER ARTIFACTS,claim map,True,185 claims,True
+PAPER ARTIFACTS,result registry,True,,True
+PAPER ARTIFACTS,artifact manifest,True,985 entries,True
+PAPER ARTIFACTS,cross-domain synthesis produced,True,6 synthesised claims,True
+PAPER ARTIFACTS,paper snapshot written,True,paper_run_id f75fd440f553168a,True
+PAPER ARTIFACTS,"final summary derived from disk artifacts, not from RAM",True,"disk artifacts (CSV/JSON), not in-memory state",True
+PAPER ARTIFACTS,claim map has no unresolved status,True,185 claims,True
+PAPER ARTIFACTS,no paper-required artifact missing from disk,True,0 missing,True
+PAPER ARTIFACTS,fig7_odg_ablation.png,True,,True
+PAPER ARTIFACTS,fig8_efficiency_pareto.png,True,,True
+PAPER ARTIFACTS,every paper figure has caption metadata,True,0 without a .caption.json,True
+ENVIRONMENT,package versions frozen,True,,True
+ENVIRONMENT,hardware recorded,True,cuda / Tesla T4,True
+ENVIRONMENT,config hash recorded,True,637c06308f5c,True
+ENVIRONMENT,training signatures stored per run,True,configs/experiment_registry.csv,True
+ENVIRONMENT,quantization backend verified,True,x86,True
+ENVIRONMENT,ImageNet initialisation as configured,True,requested=True used=True,False

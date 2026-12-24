@@ -1,0 +1,48 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Deployment efficiency on CPU. Serialized state-dict size and batch-1 latency (median, p90 and p95 over repeated timed runs after warm-up, fixed thread count, same machine and same inference path for every condition). 'INT8 verified' is the per-artifact conversion check, not an assumption. ODG-QAT shares standard QAT's inference graph, so parity here is the check that the mitigation is training-only.}
+\label{tab:efficiency}
+\begin{tabular}{lllrrrrrrrrrr}
+\toprule
+Dataset & Head & Condition & Size (MB) & Size vs FP32 & Latency b1 median (ms) & Latency b1 p90 (ms) & Latency b1 p95 (ms) & Speedup vs FP32 & Throughput b1 (img/s) & Throughput b8 (img/s) & Params (M) & INT8 verified \\
+\midrule
+adience & ce & FP32 & 42.73 & 1.00 & 57.52 & 59.68 & 60.67 & 1.00 & 17.38 & 21.69 & 11.18 & False \\
+adience & ce & PTQ INT8 & 10.79 & 3.96 & 31.69 & 33.39 & 33.62 & 1.82 & 31.55 & 34.02 & -- & True \\
+adience & ce & QAT INT8 (A0 standard) & 10.79 & 3.96 & 31.94 & 33.52 & 34.25 & 1.80 & 31.31 & 33.87 & -- & True \\
+adience & coral & FP32 & 42.71 & 1.00 & 58.10 & 62.26 & 63.12 & 1.00 & 17.21 & 21.61 & 11.18 & False \\
+adience & coral & ODG-QAT (A3 full) & 10.79 & 3.96 & 32.54 & 36.08 & 36.68 & 1.79 & 30.73 & 33.22 & -- & True \\
+adience & coral & PTQ INT8 & 10.79 & 3.96 & 30.67 & 32.95 & 33.57 & 1.89 & 32.61 & 34.08 & -- & True \\
+adience & coral & QAT INT8 (A0 standard) & 10.79 & 3.96 & 32.05 & 33.65 & 33.94 & 1.81 & 31.20 & 33.76 & -- & True \\
+adience & coral & QAT + distance (A1) & 10.79 & 3.96 & 31.76 & 33.24 & 33.89 & 1.83 & 31.49 & 33.46 & -- & True \\
+adience & coral & QAT + guard (A2) & 10.79 & 3.96 & 32.18 & 34.40 & 34.94 & 1.81 & 31.08 & 33.06 & -- & True \\
+adience & corn & FP32 & 42.72 & 1.00 & 58.73 & 61.62 & 62.47 & 1.00 & 17.03 & 21.51 & 11.18 & False \\
+adience & corn & PTQ INT8 & 10.79 & 3.96 & 32.26 & 34.46 & 34.76 & 1.82 & 31.00 & 33.51 & -- & True \\
+adience & corn & QAT INT8 (A0 standard) & 10.79 & 3.96 & 32.11 & 33.52 & 34.79 & 1.83 & 31.14 & 33.09 & -- & True \\
+aesthetics & ce & FP32 & 42.72 & 1.00 & 59.07 & 61.20 & 61.85 & 1.00 & 16.93 & 21.56 & 11.18 & False \\
+aesthetics & ce & PTQ INT8 & 10.79 & 3.96 & 31.70 & 33.97 & 34.26 & 1.86 & 31.55 & 33.75 & -- & True \\
+aesthetics & ce & QAT INT8 (A0 standard) & 10.79 & 3.96 & 31.44 & 33.34 & 33.76 & 1.88 & 31.80 & 33.90 & -- & True \\
+aesthetics & coral & FP32 & 42.71 & 1.00 & 58.00 & 59.53 & 59.71 & 1.00 & 17.24 & 21.48 & 11.18 & False \\
+aesthetics & coral & ODG-QAT (A3 full) & 10.79 & 3.96 & 32.10 & 33.76 & 33.97 & 1.81 & 31.15 & 33.78 & -- & True \\
+aesthetics & coral & PTQ INT8 & 10.79 & 3.96 & 32.23 & 33.61 & 34.39 & 1.80 & 31.02 & 33.38 & -- & True \\
+aesthetics & coral & QAT INT8 (A0 standard) & 10.79 & 3.96 & 32.10 & 33.18 & 33.47 & 1.81 & 31.15 & 34.14 & -- & True \\
+aesthetics & coral & QAT + distance (A1) & 10.79 & 3.96 & 31.57 & 33.51 & 33.73 & 1.84 & 31.67 & 33.95 & -- & True \\
+aesthetics & coral & QAT + guard (A2) & 10.79 & 3.96 & 31.99 & 33.50 & 34.04 & 1.81 & 31.26 & 33.53 & -- & True \\
+aesthetics & corn & FP32 & 42.72 & 1.00 & 60.10 & 63.11 & 64.25 & 1.00 & 16.64 & 21.87 & 11.18 & False \\
+aesthetics & corn & PTQ INT8 & 10.79 & 3.96 & 31.41 & 32.85 & 33.30 & 1.91 & 31.84 & 33.59 & -- & True \\
+aesthetics & corn & QAT INT8 (A0 standard) & 10.79 & 3.96 & 32.30 & 33.46 & 33.74 & 1.86 & 30.96 & 33.36 & -- & True \\
+aptos & ce & FP32 & 42.72 & 1.00 & 59.88 & 63.34 & 64.10 & 1.00 & 16.70 & 21.81 & 11.18 & False \\
+aptos & ce & PTQ INT8 & 10.79 & 3.96 & 32.10 & 33.11 & 33.35 & 1.87 & 31.15 & 33.42 & -- & True \\
+aptos & ce & QAT INT8 (A0 standard) & 10.79 & 3.96 & 31.74 & 33.13 & 33.31 & 1.89 & 31.50 & 33.85 & -- & True \\
+aptos & coral & FP32 & 42.71 & 1.00 & 59.45 & 63.63 & 64.80 & 1.00 & 16.82 & 21.83 & 11.18 & False \\
+aptos & coral & ODG-QAT (A3 full) & 10.79 & 3.96 & 32.53 & 35.47 & 36.65 & 1.83 & 30.74 & 33.31 & -- & True \\
+aptos & coral & PTQ INT8 & 10.79 & 3.96 & 32.07 & 34.19 & 34.35 & 1.85 & 31.18 & 33.76 & -- & True \\
+aptos & coral & QAT INT8 (A0 standard) & 10.79 & 3.96 & 32.47 & 33.83 & 34.69 & 1.83 & 30.80 & 33.43 & -- & True \\
+aptos & coral & QAT + distance (A1) & 10.79 & 3.96 & 32.23 & 33.31 & 33.94 & 1.84 & 31.03 & 33.22 & -- & True \\
+aptos & coral & QAT + guard (A2) & 10.79 & 3.96 & 32.98 & 33.99 & 34.01 & 1.80 & 30.32 & 33.67 & -- & True \\
+aptos & corn & FP32 & 42.72 & 1.00 & 57.67 & 60.59 & 61.72 & 1.00 & 17.34 & 21.93 & 11.18 & False \\
+aptos & corn & PTQ INT8 & 10.79 & 3.96 & 31.76 & 33.71 & 34.58 & 1.82 & 31.49 & 33.58 & -- & True \\
+aptos & corn & QAT INT8 (A0 standard) & 10.79 & 3.96 & 32.29 & 34.30 & 35.36 & 1.79 & 30.97 & 33.64 & -- & True \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,33 @@
+{
+  "signature": {
+    "dataset": "aesthetics",
+    "dataset_hash": "28e06078cd6ba54e",
+    "split_hash": "2e8bdb1c34746103",
+    "condition": "fp32_ft",
+    "head": "coral",
+    "seed": 2026,
+    "split": "test",
+    "source_run_signature": "247566d7ad18",
+    "parent_fp32_signature": "b0a50fa3b32a",
+    "model_impl_version": "1.1.0",
+    "quant_engine": "x86",
+    "backbone": "resnet18",
+    "image_size": 224,
+    "pred_tag": "",
+    "paper_mode": true,
+    "smoke_test": false
+  },
+  "signature_hash": "93b157a55f79",
+  "sample_id_hash": "cb2c894875562d9d565ecb1d08a18323d8863d4e42ffb4683fbec442f3ccdd69",
+  "n_samples": 2518,
+  "n_groups": 1143,
+  "margin_type": "ordinal decision margin",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "created_at": "2026-12-24T05:44:34Z",
+  "source_run_dir": "models/finetune_control/paper/aesthetics__coral__seed2026__247566d7ad18",
+  "source_run_signature": "247566d7ad18",
+  "source_checkpoint": "best_model.pt",
+  "checkpoint_sha256": "c0bf5bddbbe1849e3de29224c745a55dca1ab03c955085bd133a72591e8f5f5a",
+  "parent_fp32_signature": "b0a50fa3b32a"
+}

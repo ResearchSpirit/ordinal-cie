@@ -1,0 +1,27 @@
+{
+  "identical_outputs": {
+    "adience": {
+      "test_images": 3514,
+      "test_in_val": 0,
+      "largest_identical_group": 3
+    },
+    "aesthetics": {
+      "test_images": 2518,
+      "test_in_val": 0,
+      "largest_identical_group": 1
+    },
+    "aptos": {
+      "test_images": 733,
+      "test_in_val": 0,
+      "largest_identical_group": 2
+    }
+  },
+  "agreement_with_notebook": {
+    "dqwk": 8.063718580017532e-09,
+    "dqwk_ci": 1.491862189340054e-16,
+    "ocie": 9.194034422677078e-17,
+    "ocie_ci": 9.020562075079397e-17,
+    "sdi_holm": 2.7755575615628914e-17,
+    "verdicts_equal": true
+  }
+}

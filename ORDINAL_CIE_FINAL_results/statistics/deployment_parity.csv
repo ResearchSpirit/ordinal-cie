@@ -1,0 +1,4 @@
+dataset,head,size_diff_mb,latency_diff_ms,latency_rel_diff,size_parity,latency_within_tolerance
+adience,coral,0.0,0.4952275012328755,0.015453194889125617,True,True
+aesthetics,coral,0.0,0.004342000465840101,0.00013526571589972335,True,True
+aptos,coral,0.0,0.06093400133977411,0.0018765064331506256,True,True

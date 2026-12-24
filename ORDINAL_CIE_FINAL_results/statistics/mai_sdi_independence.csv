@@ -1,0 +1,4 @@
+dataset,majority_grade,K,majority_at_scale_end,algebraic_identity,"corr(MAI_i, SDI_i)",independent_evidence
+adience,4,8,False,none,0.169146812722359,True
+aesthetics,2,5,False,none,-0.6443445929952681,True
+aptos,0,5,True,MAI = -SDI,-1.0,False

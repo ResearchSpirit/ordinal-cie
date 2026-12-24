@@ -1,0 +1,116 @@
+# ORDINAL-CIE reproducibility audit
+
+generated 2026-12-24T06:42:57Z | run mode **PAPER** | config_hash `637c06308f5c` | impl `1.1.0` | quant engine `x86`
+
+- PASS | DATA | adience: present with provenance (reused cached metadata (17516 rows))
+- PASS | DATA | adience: dataset hash recorded (7d369950f5f05b16)
+- PASS | DATA | adience: split frozen and hashed (76d2e1e24d43bc48)
+- PASS | DATA | adience: no group crosses splits (0 leaking groups)
+- PASS | DATA | adience: calibration ids are TRAIN-only (512 calibration images)
+- PASS | DATA | adience: majority grade from TRAIN only (m = 4)
+- PASS | DATA | adience: not a synthetic proxy in PAPER_MODE
+- PASS | DATA | aesthetics: present with provenance (12779 images from labels.csv; 5331 duplicate-safe groups; rebuilt 12779 images from Flickr (81.5% coverage, 5332 owners))
+- PASS | DATA | aesthetics: dataset hash recorded (28e06078cd6ba54e)
+- PASS | DATA | aesthetics: split frozen and hashed (2e8bdb1c34746103)
+- PASS | DATA | aesthetics: no group crosses splits (0 leaking groups)
+- PASS | DATA | aesthetics: calibration ids are TRAIN-only (512 calibration images)
+- PASS | DATA | aesthetics: majority grade from TRAIN only (m = 2)
+- PASS | DATA | aesthetics: not a synthetic proxy in PAPER_MODE
+- PASS | DATA | aesthetics: reconstruction coverage clears the paper gate (81.5% of 15686 annotated photos recovered (gate 75%))
+- PASS | DATA | aesthetics: rebuild provenance recorded for the paper (data/manifests/aesthetics_provenance.json)
+- PASS | DATA | aptos: present with provenance (3662 labelled training images; 3523 duplicate-safe groups)
+- PASS | DATA | aptos: dataset hash recorded (5d182d6bff39e636)
+- PASS | DATA | aptos: split frozen and hashed (d61dcbc3aa3391bd)
+- PASS | DATA | aptos: no group crosses splits (0 leaking groups)
+- PASS | DATA | aptos: calibration ids are TRAIN-only (512 calibration images)
+- PASS | DATA | aptos: majority grade from TRAIN only (m = 0)
+- PASS | DATA | aptos: not a synthetic proxy in PAPER_MODE
+- PASS | FP32 | every dataset x head x seed trained (27/27)
+- PASS | FP32 | extra-finetune control complete (27/27)
+- PASS | COMPRESSION | ptq runs complete (27/27)
+- PASS | COMPRESSION | qat_a0 runs complete (27/27)
+- PASS | COMPRESSION | qat_a1 runs complete (9/9)
+- PASS | COMPRESSION | qat_a2 runs complete (9/9)
+- PASS | COMPRESSION | odg_qat runs complete (9/9)
+- PASS | COMPRESSION | ODG hyper-parameters selected on VALIDATION only (3 selections, seed 42)
+- PASS | COMPRESSION | every converted artifact verified as real INT8 (81 artifacts, min quantized modules = 23)
+- PASS | COMPRESSION | no residual float Conv2d or Linear in any converted artifact (81/81 artifacts carry the full check)
+- PASS | COMPRESSION | INT8 verification stored for every compressed artifact (132 records -> metrics/aggregate/int8_verification_log.csv; 114 backed by the direct strict module count, the rest by 'no float Conv2d or Linear survived conversion')
+- PASS | COMPRESSION | every compressed artifact records its FP32 parent signature (81/81 with lineage)
+- PASS | COMPRESSION | benchmarked artifacts re-verified as INT8 at benchmark time (27 verified rows)
+- PASS | PROTOCOL | final protocol frozen and hashed (sha256 d46fbb5cd8c3534a)
+- PASS | PROTOCOL | test unlocked only AFTER the protocol freeze (unlocked at 2026-12-24T05:41:15Z)
+- PASS | PROTOCOL | ODG hyper-parameters recorded in the frozen protocol (3 selections)
+- PASS | PROTOCOL | no dataset provenance placeholder (adience=ok, aesthetics=ok, aptos=ok)
+- PASS | PROTOCOL | no credentials inside the research artifact tree (configs/ is hashed into the artifact manifest and shipped with results)
+- PASS | PROTOCOL | pre-specified thresholds fixed before the test unlock (hashed in final_protocol.json (15 rules))
+- PASS | PROTOCOL | frozen protocol still describes the executed run (protocol content and file hash unchanged since the freeze)
+- PASS | PROTOCOL | every test prediction was produced under this experiment's data and code (135/135 test prediction(s) match the frozen dataset hashes, split hashes, model implementation, backbone and quantization engine)
+- skip | PROTOCOL | protocol file identical to the previous freeze (0 pre-existing test file(s); previous protocol None, now d46fbb5cd8c3534a  - informational: the decision rules and the artifacts are checked separately)
+- PASS | PROTOCOL | decision rules identical at every freeze in this output directory (hash af5148cfb5a511dc across 1 freeze(s))
+- PASS | PROTOCOL | evidence present for every research question in the declared scope (scope RQ1+RQ2+RQ3: RQ1=108 tests, RQ2=378 coefficients, RQ3=9 comparisons)
+- PASS | PROTOCOL | RQ3 (the mitigation) evaluated (ODG-QAT ablation A0-A3 present)
+- PASS | PROTOCOL | dataset set matches the lock fixed before the run (lock=['adience', 'aesthetics', 'aptos']  active=['adience', 'aesthetics', 'aptos'])
+- PASS | PREDICTIONS | FP32 test predictions stored (27 runs)
+- PASS | PREDICTIONS | every prediction file has a provenance sidecar (279/279 'paper__' files with .meta.json)
+- PASS | PREDICTIONS | every prediction names the checkpoint that produced it (0 without a source signature)
+- PASS | PREDICTIONS | every compressed prediction names its FP32 parent (0 without a parent signature)
+- PASS | PREDICTIONS | no provisional predictions used (0 provisional of 279 'paper__' file(s))
+- PASS | PREDICTIONS | compressed predictions verified against their FP32 parent (108 pairs checked, 0 violations)
+- PASS | PREDICTIONS | EVERY compressed prediction has an exact FP32 parent (no unverifiable cell) (108/108 pairs verifiable (100.0% coverage))
+- PASS | PREDICTIONS | all checkpoints match the hash recorded when their run finished (447/447 verified)
+- PASS | PREDICTIONS | per-sample pairing verified for every comparison (compare_fp32_vs_compressed asserts sample_id and y_true alignment on every call)
+- PASS | PREDICTIONS | no NaN in per-sample drift quantities
+- PASS | PREDICTIONS | predictions within 0..K-1
+- PASS | RQ1 | O-CIE / SDI / MAI / harmful drift estimated (108 tests)
+- PASS | RQ1 | aggregate performance reported beside drift (36 rows)
+- PASS | RQ1 | MAI/SDI degeneracy checked (2/3 datasets give independent MAI evidence)
+- PASS | RQ2 | margin and class-frequency vulnerability models fitted (21 fits)
+- PASS | RQ2 | margin vulnerability curve computed (210 bins)
+- PASS | RQ3 | ODG ablation A0-A3 present (12 rows)
+- PASS | RQ3 | paired ODG vs standard-QAT statistics (9 comparisons)
+- PASS | RQ3 | efficiency benchmarked (36 models)
+- PASS | RQ3 | deployment parity verified (size parity vs standard QAT)
+- PASS | STATISTICS | bootstrap CIs computed (10000 replicates)
+- PASS | STATISTICS | p-values come from the permutation null, not the bootstrap (10000 cluster sign-flips)
+- PASS | STATISTICS | O-CIE carries no p-value by design (estimate + CI + practical threshold only)
+- PASS | STATISTICS | aggregate performance judged by Delta QWK non-inferiority (27 configurations, margin 0.01)
+- PASS | STATISTICS | dissociation reported at two evidential levels (9 statistically supported of 27)
+- PASS | STATISTICS | cluster definition recorded with every result (adience=user_id, aesthetics=owner, aptos=duplicate_group)
+- PASS | STATISTICS | RQ2 margin association tested against its own controls (SIGN FLIPS UNDER CONTROLS, SIGN-STABLE, STABLE)
+- PASS | STATISTICS | multiple-comparison correction applied per RQ family (Holm, alpha=0.05)
+- PASS | STATISTICS | Holm corrections complete (no uncorrected p is reported as a finding) (RQ1 and RQ2 families both corrected)
+- PASS | STATISTICS | non-inferiority margin fixed before test evaluation (margin 0.01 is inside CONFIG_HASH 637c06308f5c)
+- PASS | STATISTICS | multi-seed handled without pseudo-replication (Option A: per-sample seed averaging, cluster bootstrap over groups)
+- PASS | PAPER ARTIFACTS | table1_datasets_protocol.csv
+- PASS | PAPER ARTIFACTS | table2_main_results.csv
+- PASS | PAPER ARTIFACTS | table3_per_grade.csv
+- PASS | PAPER ARTIFACTS | table4_rq2_vulnerability.csv
+- PASS | PAPER ARTIFACTS | table5_odg_ablation.csv
+- PASS | PAPER ARTIFACTS | table6_efficiency.csv
+- PASS | PAPER ARTIFACTS | table7_claim_map.csv
+- PASS | PAPER ARTIFACTS | fig1_concept.png
+- PASS | PAPER ARTIFACTS | fig2_class_distributions.png
+- PASS | PAPER ARTIFACTS | fig3_retention_vs_drift.png
+- PASS | PAPER ARTIFACTS | fig4a_sdi_forest.png
+- PASS | PAPER ARTIFACTS | fig5_transitions.png
+- PASS | PAPER ARTIFACTS | fig6_margin_vulnerability.png
+- PASS | PAPER ARTIFACTS | claim map (185 claims)
+- PASS | PAPER ARTIFACTS | result registry
+- PASS | PAPER ARTIFACTS | artifact manifest (985 entries)
+- PASS | PAPER ARTIFACTS | cross-domain synthesis produced (6 synthesised claims)
+- PASS | PAPER ARTIFACTS | paper snapshot written (paper_run_id f75fd440f553168a)
+- PASS | PAPER ARTIFACTS | final summary derived from disk artifacts, not from RAM (disk artifacts (CSV/JSON), not in-memory state)
+- PASS | PAPER ARTIFACTS | claim map has no unresolved status (185 claims)
+- PASS | PAPER ARTIFACTS | no paper-required artifact missing from disk (0 missing)
+- PASS | PAPER ARTIFACTS | fig7_odg_ablation.png
+- PASS | PAPER ARTIFACTS | fig8_efficiency_pareto.png
+- PASS | PAPER ARTIFACTS | every paper figure has caption metadata (0 without a .caption.json)
+- PASS | ENVIRONMENT | package versions frozen
+- PASS | ENVIRONMENT | hardware recorded (cuda / Tesla T4)
+- PASS | ENVIRONMENT | config hash recorded (637c06308f5c)
+- PASS | ENVIRONMENT | training signatures stored per run (configs/experiment_registry.csv)
+- PASS | ENVIRONMENT | quantization backend verified (x86)
+- PASS | ENVIRONMENT | ImageNet initialisation as configured (requested=True used=True)
+
+**Mandatory failures: 0**

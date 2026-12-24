@@ -1,0 +1,14 @@
+{
+  "figure": "fig4b_mai_forest",
+  "png": "fig4b_mai_forest.png",
+  "pdf": "fig4b_mai_forest.pdf",
+  "caption": "MAI per dataset, head and compression condition, with 95% cluster-bootstrap confidence intervals.",
+  "purpose": "",
+  "source_table": "",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T06:41:16Z"
+}

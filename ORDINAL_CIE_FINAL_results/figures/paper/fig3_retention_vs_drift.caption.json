@@ -1,0 +1,14 @@
+{
+  "figure": "fig3_retention_vs_drift",
+  "png": "fig3_retention_vs_drift.png",
+  "pdf": "fig3_retention_vs_drift.pdf",
+  "caption": "Each point is one dataset x head x seed run. Horizontal position is the aggregate metric a practitioner would check; vertical position is the drift it cannot express.",
+  "purpose": "The headline figure: aggregate QWK retention against ordinal drift, showing that the two are not the same axis.",
+  "source_table": "tables/csv/table2_main_results.csv",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T06:41:14Z"
+}

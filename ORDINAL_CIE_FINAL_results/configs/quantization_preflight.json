@@ -1,0 +1,13 @@
+{
+  "engine": "x86",
+  "ok": true,
+  "n_quantized_modules": 4,
+  "n_int8_modules": 4,
+  "n_qint8_tensors": 1,
+  "output_shape_match": true,
+  "max_abs_diff_vs_fp32": 0.004781544208526611,
+  "qat_path_ok": true,
+  "torchscript_ok": true,
+  "torchscript_bytes": 19965,
+  "checked_at": "2026-12-24T02:13:19Z"
+}

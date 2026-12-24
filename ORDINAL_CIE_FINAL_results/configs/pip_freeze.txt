@@ -1,0 +1,15 @@
+# ORDINAL-CIE exact environment, captured 2026-12-24T02:13:20Z
+# python 3.13.18 on Linux-6.6.159+-x86_64-with-glibc2.39
+# device cuda (Tesla T4), CUDA 12.8, quant engine x86
+# config_hash 637c06308f5c
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+statsmodels==0.15.0
+matplotlib==3.10.0
+pillow==13.0.0
+tqdm==4.67.3
+kagglehub==1.0.3

@@ -1,0 +1,4 @@
+Dataset,Domain,N,K,Train,Val,Test,Majority grade (train),Imbalance ratio,Backbone,Split type
+adience,Facial age-group estimation,17516,8,11390,2612,3514,4,6.121686746987952,resnet18,subject-exclusive
+aesthetics,Photographic aesthetic quality,12779,5,8182,2079,2518,2,281.8888888888889,resnet18,photographer-exclusive
+aptos,Diabetic-retinopathy severity grading,3662,5,2380,549,733,0,9.352331606217616,resnet18,duplicate-exclusive

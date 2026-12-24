@@ -1,0 +1,134 @@
+{
+  "adience": {
+    "name": "OUI-Adience faces (age groups)",
+    "domain": "Facial age-group estimation",
+    "K": 8,
+    "class_names": [
+      "0-2",
+      "4-6",
+      "8-12",
+      "15-20",
+      "25-32",
+      "38-43",
+      "48-53",
+      "60+"
+    ],
+    "access": "drive_copy_or_kaggle_mirror",
+    "kaggle_slug": "alfredhhw/adiencegender",
+    "kaggle_kind": "dataset",
+    "reference": "E. Eidinger, R. Enbar, T. Hassner, 'Age and Gender Estimation of Unfiltered Faces', IEEE Trans. Information Forensics and Security, 2014.",
+    "source_url": "https://talhassner.github.io/home/projects/Adience/Adience-data.html",
+    "license_note": "Released for research use by the original authors; requires agreeing to their terms. Not redistributed by this notebook.",
+    "split_protocol": "group",
+    "group_key": "user_id",
+    "expected_layout": [
+      "data/raw/adience/fold_0_data.txt ... fold_4_data.txt",
+      "data/raw/adience/aligned/<user_id>/landmark_aligned_face.<face_id>.<original_image>",
+      "  (a 'faces/<user_id>/coarse_tilt_aligned_face.*' tree is also accepted)"
+    ],
+    "instructions": "Request the OUI-Adience release from the project page, then place the five fold_*_data.txt files and the aligned/ (or faces/) image tree under data/raw/adience/. Subject-exclusive splitting uses the user_id column, so the fold files are mandatory - the images alone are not enough."
+  },
+  "aesthetics": {
+    "name": "Image Aesthetics (5-level ordinal, ICWSM 2015)",
+    "domain": "Photographic aesthetic quality",
+    "K": 5,
+    "class_names": [
+      "unacceptable",
+      "flawed",
+      "ordinary",
+      "professional",
+      "exceptional"
+    ],
+    "access": "auto_rebuild",
+    "kaggle_slug": null,
+    "kaggle_kind": "dataset",
+    "reference": "R. Schifanella, M. Redi, L. M. Aiello, 'An Image is Worth More than a Thousand Favorites: Surfacing the Hidden Beauty of Flickr Pictures', ICWSM 2015. The same 5-level benchmark used by POE (CVPR 2021) and Ord2Seq (ICCV 2023).",
+    "source_url": "http://www.di.unito.it/~schifane/dataset/beauty-icwsm15/",
+    "license_note": "The release distributes annotations plus public Flickr photo ids; the photographs are Creative Commons images from YFCC100M and are fetched from Flickr, not redistributed by this notebook. Report the recovered coverage from data/manifests/aesthetics_flickr_rebuild.json.",
+    "split_protocol": "group",
+    "group_key": "owner",
+    "expected_layout": [
+      "data/raw/aesthetics/beauty-icwsm15-dataset.tsv   (annotations, downloaded for you)",
+      "data/raw/aesthetics/flickr_urls.csv              (resolve checkpoint, written for you)",
+      "data/raw/aesthetics/labels.csv                   (image,label,group,category)",
+      "data/raw/aesthetics/images/<0..4>/<photo_id>.jpg"
+    ],
+    "instructions": "Nothing to do by hand: with ALLOW_AESTHETICS_DOWNLOAD = True, Section 9c downloads the ICWSM 2015 annotation TSV, resolves each Flickr photo id to a live image url without an API key, and downloads the photos. It checkpoints to flickr_urls.csv, so an interrupted run resumes where it stopped. If you would rather supply your own copy, write data/raw/aesthetics/labels.csv with an 'image' column (path relative to data/raw/aesthetics/) and an integer 'label' column in 0..4 where 0 = unacceptable and 4 = exceptional."
+  },
+  "knee_oa": {
+    "name": "Knee osteoarthritis KL grading",
+    "domain": "Radiographic osteoarthritis severity",
+    "K": 5,
+    "class_names": [
+      "0 none",
+      "1 doubtful",
+      "2 minimal",
+      "3 moderate",
+      "4 severe"
+    ],
+    "access": "kaggle_dataset",
+    "kaggle_slug": "shashwatwork/knee-osteoarthritis-dataset-with-severity",
+    "kaggle_kind": "dataset",
+    "reference": "Knee Osteoarthritis Dataset with Severity Grading (Kaggle), knee radiographs from the Osteoarthritis Initiative graded on the Kellgren-Lawrence 0-4 scale.",
+    "source_url": "https://www.kaggle.com/datasets/shashwatwork/knee-osteoarthritis-dataset-with-severity",
+    "license_note": "Redistributed on Kaggle under the terms stated on the dataset page; check them and record the version you downloaded. Not redistributed by this notebook.",
+    "split_protocol": "stratified",
+    "group_key": null,
+    "expected_layout": [
+      "data/raw/knee_oa/train/<0..4>/*.png   (val/ and test/ are pooled in as well)",
+      "  (any <0..4> class-subfolder tree under data/raw/knee_oa/ is accepted)"
+    ],
+    "instructions": "Either let this notebook download it with your Kaggle token (ALLOW_KAGGLE_DOWNLOAD = True; no competition rules to accept for a plain dataset), or download the zip from the dataset page and extract it under data/raw/knee_oa/. The released train/val/test folders are pooled and re-split by this notebook's own frozen protocol, so every condition sees an identical split."
+  },
+  "aptos": {
+    "name": "APTOS 2019 Blindness Detection",
+    "domain": "Diabetic-retinopathy severity grading",
+    "K": 5,
+    "class_names": [
+      "0 No DR",
+      "1 Mild",
+      "2 Moderate",
+      "3 Severe",
+      "4 Proliferative"
+    ],
+    "access": "kaggle_competition",
+    "kaggle_slug": "aptos2019-blindness-detection",
+    "kaggle_kind": "competition",
+    "reference": "APTOS 2019 Blindness Detection, Kaggle competition, Asia Pacific Tele-Ophthalmology Society, 2019.",
+    "source_url": "https://www.kaggle.com/competitions/aptos2019-blindness-detection/data",
+    "license_note": "Kaggle competition rules apply and must be accepted in your Kaggle account before the API will serve the files. Only the LABELLED training split is used here; the competition test set has no public labels.",
+    "split_protocol": "group",
+    "group_key": "duplicate_group",
+    "expected_layout": [
+      "data/raw/aptos/train.csv          with columns: id_code,diagnosis",
+      "data/raw/aptos/train_images/<id_code>.png"
+    ],
+    "instructions": "Accept the competition rules on Kaggle and store KAGGLE_API_TOKEN in Colab Secrets. The notebook downloads the official files itself."
+  },
+  "synthetic_smoke": {
+    "name": "Synthetic ordinal proxy (PIPELINE VALIDATION ONLY)",
+    "domain": "Procedurally generated ordinal severity",
+    "K": 5,
+    "class_names": [
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ],
+    "access": "generated",
+    "kaggle_slug": null,
+    "kaggle_kind": null,
+    "reference": "Generated by this notebook (Section 9b). NOT a real dataset.",
+    "source_url": "n/a",
+    "license_note": "Generated locally; no external data involved.",
+    "split_protocol": "group",
+    "group_key": "subject",
+    "expected_layout": [
+      "data/raw/synthetic_smoke/images.npy",
+      "data/raw/synthetic_smoke/metadata.csv"
+    ],
+    "instructions": "Generated automatically in SMOKE_TEST mode; refused in PAPER_MODE."
+  },
+  "_saved_at": "2026-12-24T02:13:22Z"
+}

@@ -1,0 +1,28 @@
+dataset,head,seed,condition,variant,lambda_d,lambda_g,tau,gamma,int8_state_dict_mb,size_reduction_x
+adience,coral,42,qat_a1,A1 QAT + distance,0.5,0.0,,,10.79,3.959
+adience,coral,1337,qat_a1,A1 QAT + distance,0.5,0.0,,,10.79,3.959
+adience,coral,2026,qat_a1,A1 QAT + distance,0.5,0.0,,,10.79,3.959
+adience,coral,42,qat_a2,A2 QAT + margin guard,0.0,1.0,0.10076758265495298,1.0,10.79,3.959
+adience,coral,1337,qat_a2,A2 QAT + margin guard,0.0,1.0,0.10492224991321564,1.0,10.79,3.959
+adience,coral,2026,qat_a2,A2 QAT + margin guard,0.0,1.0,0.10302466154098511,1.0,10.79,3.959
+adience,coral,42,odg_qat,A3 full ODG-QAT,0.5,1.0,0.10076758265495298,1.0,10.79,3.959
+adience,coral,1337,odg_qat,A3 full ODG-QAT,0.5,1.0,0.10492224991321562,1.0,10.79,3.959
+adience,coral,2026,odg_qat,A3 full ODG-QAT,0.5,1.0,0.10302466154098511,1.0,10.79,3.959
+aesthetics,coral,42,qat_a1,A1 QAT + distance,0.5,0.0,,,10.79,3.959
+aesthetics,coral,1337,qat_a1,A1 QAT + distance,0.5,0.0,,,10.79,3.959
+aesthetics,coral,2026,qat_a1,A1 QAT + distance,0.5,0.0,,,10.79,3.959
+aesthetics,coral,42,qat_a2,A2 QAT + margin guard,0.0,0.5,0.2274103462696075,1.0,10.79,3.959
+aesthetics,coral,1337,qat_a2,A2 QAT + margin guard,0.0,0.5,0.195469930768013,1.0,10.79,3.959
+aesthetics,coral,2026,qat_a2,A2 QAT + margin guard,0.0,0.5,0.2420324683189392,1.0,10.79,3.959
+aesthetics,coral,42,odg_qat,A3 full ODG-QAT,0.5,0.5,0.2274103462696075,1.0,10.79,3.959
+aesthetics,coral,1337,odg_qat,A3 full ODG-QAT,0.5,0.5,0.19546993076801294,1.0,10.79,3.959
+aesthetics,coral,2026,odg_qat,A3 full ODG-QAT,0.5,0.5,0.2420324683189392,1.0,10.79,3.959
+aptos,coral,42,qat_a1,A1 QAT + distance,1.0,0.0,,,10.79,3.959
+aptos,coral,1337,qat_a1,A1 QAT + distance,1.0,0.0,,,10.79,3.959
+aptos,coral,2026,qat_a1,A1 QAT + distance,1.0,0.0,,,10.79,3.959
+aptos,coral,42,qat_a2,A2 QAT + margin guard,0.0,1.0,1.4779152870178223,1.0,10.79,3.959
+aptos,coral,1337,qat_a2,A2 QAT + margin guard,0.0,1.0,1.3639033436775208,1.0,10.79,3.959
+aptos,coral,2026,qat_a2,A2 QAT + margin guard,0.0,1.0,1.185682773590088,1.0,10.79,3.959
+aptos,coral,42,odg_qat,A3 full ODG-QAT,1.0,1.0,1.4779152870178223,1.0,10.79,3.959
+aptos,coral,1337,odg_qat,A3 full ODG-QAT,1.0,1.0,1.3639033436775208,1.0,10.79,3.959
+aptos,coral,2026,odg_qat,A3 full ODG-QAT,1.0,1.0,1.185682773590088,1.0,10.79,3.959

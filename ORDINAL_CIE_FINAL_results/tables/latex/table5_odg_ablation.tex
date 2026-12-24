@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{ODG-QAT ablation. A0 task loss only; A1 adds the distance-aware ordinal term; A2 adds the vulnerability-weighted margin guard; A3 is the full objective. Identical seeds, data, budget, backbone and quantization backend across arms. Mean over seeds with between-seed SD.}
+\label{tab:ablation}
+\begin{tabular}{lllrrrrrrrrrrr}
+\toprule
+dataset & head & Arm & comp\_qwk & comp\_qwk\_sd & qwk\_retention & comp\_mae & ocie\_mean & ocie\_mean\_sd & sdi & harmful\_drift\_rate & harmful\_drift\_rate\_sd & beneficial\_drift\_rate & mai \\
+\midrule
+adience & coral & A3 full ODG-QAT (distance + guard) & 0.8968 & 0.0030 & 0.9967 & 0.6488 & 0.0325 & 0.0014 & -0.0079 & 0.1241 & 0.0140 & 0.0969 & -0.0088 \\
+adience & coral & A0 standard QAT & 0.9022 & 0.0003 & 1.0027 & 0.6217 & 0.0285 & 0.0013 & -0.0049 & 0.0987 & 0.0078 & 0.0979 & -0.0031 \\
+adience & coral & A1 QAT + distance-aware loss & 0.8998 & 0.0016 & 1.0000 & 0.6355 & 0.0288 & 0.0012 & -0.0028 & 0.1060 & 0.0050 & 0.0919 & -0.0086 \\
+adience & coral & A2 QAT + margin guard & 0.8988 & 0.0015 & 0.9988 & 0.6351 & 0.0319 & 0.0007 & -0.0109 & 0.1155 & 0.0029 & 0.1019 & -0.0040 \\
+aesthetics & coral & A3 full ODG-QAT (distance + guard) & 0.4399 & 0.0352 & 0.9598 & 0.5568 & 0.0522 & 0.0105 & 0.0201 & 0.1418 & 0.0428 & 0.0671 & -0.0286 \\
+aesthetics & coral & A0 standard QAT & 0.4565 & 0.0051 & 0.9975 & 0.4936 & 0.0442 & 0.0075 & 0.0141 & 0.0941 & 0.0314 & 0.0826 & -0.0094 \\
+aesthetics & coral & A1 QAT + distance-aware loss & 0.4481 & 0.0050 & 0.9793 & 0.5252 & 0.0491 & 0.0106 & 0.0219 & 0.1197 & 0.0375 & 0.0766 & -0.0207 \\
+aesthetics & coral & A2 QAT + margin guard & 0.4487 & 0.0292 & 0.9794 & 0.5372 & 0.0520 & 0.0070 & 0.0173 & 0.1316 & 0.0240 & 0.0765 & -0.0219 \\
+aptos & coral & A3 full ODG-QAT (distance + guard) & 0.8476 & 0.0057 & 0.9883 & 0.4006 & 0.0416 & 0.0063 & -0.0061 & 0.0919 & 0.0152 & 0.0678 & 0.0061 \\
+aptos & coral & A0 standard QAT & 0.8513 & 0.0048 & 0.9926 & 0.3706 & 0.0405 & 0.0043 & -0.0118 & 0.0741 & 0.0102 & 0.0809 & 0.0118 \\
+aptos & coral & A1 QAT + distance-aware loss & 0.8395 & 0.0041 & 0.9789 & 0.4075 & 0.0431 & 0.0043 & -0.0122 & 0.0960 & 0.0139 & 0.0673 & 0.0122 \\
+aptos & coral & A2 QAT + margin guard & 0.8468 & 0.0035 & 0.9873 & 0.4029 & 0.0394 & 0.0017 & -0.0017 & 0.0882 & 0.0055 & 0.0637 & 0.0017 \\
+\bottomrule
+\end{tabular}
+\end{table}

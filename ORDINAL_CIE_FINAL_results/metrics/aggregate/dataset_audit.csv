@@ -1,0 +1,4 @@
+dataset,domain,N,K,n_groups,duplicate_ids,unreadable,min_class_n,max_class_n,imbalance_ratio,median_width,median_height,n_grade_0,n_grade_1,n_grade_2,n_grade_3,n_grade_4,n_grade_5,n_grade_6,n_grade_7
+adience,Facial age-group estimation,17516,8,163,0,0,830,5081,6.121686746987952,816.0,816.0,2488,2140,2124,1642,5081,2339.0,830.0,872.0
+aesthetics,Photographic aesthetic quality,12779,5,5331,0,0,27,7611,281.8888888888889,512.0,384.0,27,559,7611,4221,361,,,
+aptos,Diabetic-retinopathy severity grading,3662,5,3523,0,0,193,1805,9.352331606217616,2144.0,1536.0,1805,370,999,193,295,,,

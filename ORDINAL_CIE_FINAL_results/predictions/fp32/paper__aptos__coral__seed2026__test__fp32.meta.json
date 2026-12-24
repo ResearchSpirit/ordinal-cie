@@ -1,0 +1,33 @@
+{
+  "signature": {
+    "dataset": "aptos",
+    "dataset_hash": "5d182d6bff39e636",
+    "split_hash": "d61dcbc3aa3391bd",
+    "condition": "fp32",
+    "head": "coral",
+    "seed": 2026,
+    "split": "test",
+    "source_run_signature": "e0956f7c2345",
+    "parent_fp32_signature": null,
+    "model_impl_version": "1.1.0",
+    "quant_engine": "x86",
+    "backbone": "resnet18",
+    "image_size": 224,
+    "pred_tag": "",
+    "paper_mode": true,
+    "smoke_test": false
+  },
+  "signature_hash": "ef1fa0996942",
+  "sample_id_hash": "6161eaa473010a372bb4ebe789f59e96602f270d7277dbdfaad060604cddde8a",
+  "n_samples": 733,
+  "n_groups": 705,
+  "margin_type": "ordinal decision margin",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "created_at": "2026-12-24T05:43:06Z",
+  "source_run_dir": "models/fp32/paper/aptos__coral__seed2026__e0956f7c2345",
+  "source_run_signature": "e0956f7c2345",
+  "source_checkpoint": "best_model.pt",
+  "checkpoint_sha256": "ad1c3f8ef55aae3313a5ec9c9d2b96ec44f4e92645213921c4ac934f703d4c11",
+  "parent_fp32_signature": null
+}

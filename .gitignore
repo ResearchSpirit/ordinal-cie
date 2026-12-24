@@ -1,0 +1,26 @@
+# Credentials
+kaggle.json
+.env
+*.token
+
+# Raw data, label files and model weights are not redistributed
+data/
+models/
+*.pt
+*.pth
+
+# Not needed to reproduce the results
+ORDINAL_CIE_FINAL_results/predictions/**/*__train__*
+ORDINAL_CIE_FINAL_results/camera_ready/paper_tables.tex
+ORDINAL_CIE_FINAL_results/camera_ready/figures/
+/figures/
+*.zip
+
+# Python, Jupyter and OS files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,32 @@
+{
+  "adience": {
+    "dataset": "adience",
+    "cluster_unit": "user_id",
+    "natural_grouping": true,
+    "n_samples": 17516,
+    "n_clusters": 163,
+    "mean_cluster_size": 107.46,
+    "max_cluster_size": 741,
+    "note": "resampling unit for every cluster bootstrap and every cluster sign-flip permutation test"
+  },
+  "aesthetics": {
+    "dataset": "aesthetics",
+    "cluster_unit": "owner",
+    "natural_grouping": true,
+    "n_samples": 12779,
+    "n_clusters": 5331,
+    "mean_cluster_size": 2.397,
+    "max_cluster_size": 425,
+    "note": "resampling unit for every cluster bootstrap and every cluster sign-flip permutation test"
+  },
+  "aptos": {
+    "dataset": "aptos",
+    "cluster_unit": "duplicate_group",
+    "natural_grouping": true,
+    "n_samples": 3662,
+    "n_clusters": 3523,
+    "mean_cluster_size": 1.039,
+    "max_cluster_size": 4,
+    "note": "resampling unit for every cluster bootstrap and every cluster sign-flip permutation test"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "budget": {
+    "FP32 training (dataset x head x seed)": 27,
+    "FP32 extra-finetune control": 27,
+    "PTQ conversions (no training)": 27,
+    "standard QAT (A0)": 27,
+    "ODG hyper-parameter search (primary seed, validation only)": 18,
+    "ODG ablations A1/A2/A3": 27,
+    "pruning stress test (no training)": 0,
+    "backbone sensitivity (FP32 + PTQ + QAT)": 0
+  },
+  "training_runs": 126,
+  "estimated_at": "2026-12-24T02:13:20Z"
+}

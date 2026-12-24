@@ -1,0 +1,22 @@
+{
+  "unlocked_at": "2026-12-24T05:41:15Z",
+  "session_started_at": "2026-12-24T02:10:52Z",
+  "final_protocol_sha256": "d46fbb5cd8c3534a48b3b36f08dcd5f9a890b982f4b69baab8ab1428acc14ec3",
+  "first_unlocked_at": "2026-12-24T05:41:15Z",
+  "protocol_unchanged_since_previous_run": false,
+  "previous_protocol_sha256": null,
+  "test_files_present_at_freeze": 0,
+  "decision_rule_hash": "af5148cfb5a511dc",
+  "decision_rules_unchanged_since_every_previous_freeze": true,
+  "conflicting_decision_rule_hashes": [],
+  "scope": {
+    "RQ1": true,
+    "RQ2": true,
+    "RQ3": true
+  },
+  "scope_label": "RQ1+RQ2+RQ3",
+  "scope_grew_since_previous_freeze": false,
+  "n_previous_freezes": 0,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER"
+}

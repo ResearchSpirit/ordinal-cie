@@ -1,0 +1,14 @@
+{
+  "figure": "fig8_efficiency_pareto",
+  "png": "fig8_efficiency_pareto.png",
+  "pdf": "fig8_efficiency_pareto.pdf",
+  "caption": "Efficiency against harmful drift. Points are annotated with test QWK, so a model that buys low drift by giving up accuracy is visible rather than hidden.",
+  "purpose": "RQ3 condition 3: harmful drift against deployment cost, showing the mitigation is training-only.",
+  "source_table": "tables/csv/table6_efficiency.csv",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T06:41:21Z"
+}

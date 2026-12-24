@@ -1,0 +1,8 @@
+{
+  "interval_estimate": "cluster bootstrap, 10000 replicates, 95% percentile CI",
+  "p_value": "cluster sign-flip permutation, 10000 replicates",
+  "correction": "Holm-Bonferroni within each RQ family, alpha = 0.05",
+  "o_cie": "estimate + CI + practical threshold only; no null-hypothesis test by design",
+  "multi_seed": "Option A: per-sample seed averaging, then cluster bootstrap; seed SD separate",
+  "non_inferiority": "CI lower bound of Delta QWK > -0.01"
+}

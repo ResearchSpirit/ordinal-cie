@@ -1,0 +1,48 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Main result. High QWK retention does not imply low ordinal drift: O-CIE, SDI and harmful drift are reported for the same models.}
+\label{tab:main_compact}
+\begin{tabular}{lllrrrrrrr}
+\toprule
+Dataset & Head & Condition & QWK & QWK retention & MAE & O-CIE & SDI & Harmful & MAI \\
+\midrule
+adience & ce & FP32 + extra finetune & 0.8778 & 0.9998 & 0.5857 & 0.0269 & -0.0030 & 0.0673 & -0.0023 \\
+adience & ce & PTQ INT8 & 0.8773 & 0.9991 & 0.5876 & 0.0110 & -0.0020 & 0.0263 & 0.0017 \\
+adience & ce & QAT INT8 (A0 standard) & 0.8773 & 0.9992 & 0.5903 & 0.0286 & -0.0019 & 0.0727 & 0.0003 \\
+adience & coral & FP32 + extra finetune & 0.9008 & 1.0011 & 0.6177 & 0.0248 & -0.0108 & 0.0841 & -0.0020 \\
+adience & coral & PTQ INT8 & 0.8997 & 0.9999 & 0.6310 & 0.0150 & 0.0051 & 0.0573 & -0.0024 \\
+adience & coral & QAT INT8 (A0 standard) & 0.9022 & 1.0027 & 0.6217 & 0.0285 & -0.0049 & 0.0987 & -0.0031 \\
+adience & coral & QAT + distance (A1) & 0.8998 & 1.0000 & 0.6355 & 0.0288 & -0.0028 & 0.1060 & -0.0086 \\
+adience & coral & QAT + guard (A2) & 0.8988 & 0.9988 & 0.6351 & 0.0319 & -0.0109 & 0.1155 & -0.0040 \\
+adience & coral & ODG-QAT (A3 full) & 0.8968 & 0.9967 & 0.6488 & 0.0325 & -0.0079 & 0.1241 & -0.0088 \\
+adience & corn & FP32 + extra finetune & 0.8912 & 1.0074 & 0.5435 & 0.0273 & 0.0043 & 0.0728 & -0.0057 \\
+adience & corn & PTQ INT8 & 0.8853 & 1.0007 & 0.5599 & 0.0094 & 0.0011 & 0.0283 & -0.0006 \\
+adience & corn & QAT INT8 (A0 standard) & 0.8885 & 1.0043 & 0.5523 & 0.0283 & 0.0068 & 0.0777 & -0.0036 \\
+aesthetics & ce & FP32 + extra finetune & 0.4592 & 0.9830 & 0.3298 & 0.0252 & -0.0003 & 0.0522 & 0.0011 \\
+aesthetics & ce & PTQ INT8 & 0.4615 & 0.9880 & 0.3242 & 0.0073 & -0.0057 & 0.0150 & 0.0046 \\
+aesthetics & ce & QAT INT8 (A0 standard) & 0.4598 & 0.9848 & 0.3308 & 0.0232 & -0.0020 & 0.0478 & 0.0001 \\
+aesthetics & coral & FP32 + extra finetune & 0.4549 & 0.9940 & 0.5032 & 0.0415 & 0.0165 & 0.0935 & -0.0128 \\
+aesthetics & coral & PTQ INT8 & 0.4615 & 1.0084 & 0.4821 & 0.0160 & -0.0038 & 0.0319 & 0.0009 \\
+aesthetics & coral & QAT INT8 (A0 standard) & 0.4565 & 0.9975 & 0.4936 & 0.0442 & 0.0141 & 0.0941 & -0.0094 \\
+aesthetics & coral & QAT + distance (A1) & 0.4481 & 0.9793 & 0.5252 & 0.0491 & 0.0219 & 0.1197 & -0.0207 \\
+aesthetics & coral & QAT + guard (A2) & 0.4487 & 0.9794 & 0.5372 & 0.0520 & 0.0173 & 0.1316 & -0.0219 \\
+aesthetics & coral & ODG-QAT (A3 full) & 0.4399 & 0.9598 & 0.5568 & 0.0522 & 0.0201 & 0.1418 & -0.0286 \\
+aesthetics & corn & FP32 + extra finetune & 0.4742 & 0.9750 & 0.3135 & 0.0193 & -0.0050 & 0.0400 & 0.0042 \\
+aesthetics & corn & PTQ INT8 & 0.4817 & 0.9902 & 0.3099 & 0.0076 & -0.0059 & 0.0151 & 0.0046 \\
+aesthetics & corn & QAT INT8 (A0 standard) & 0.4745 & 0.9757 & 0.3140 & 0.0205 & -0.0069 & 0.0425 & 0.0050 \\
+aptos & ce & FP32 + extra finetune & 0.8799 & 1.0044 & 0.2419 & 0.0155 & -0.0039 & 0.0173 & 0.0039 \\
+aptos & ce & PTQ INT8 & 0.8656 & 0.9879 & 0.2688 & 0.0160 & -0.0038 & 0.0268 & 0.0038 \\
+aptos & ce & QAT INT8 (A0 standard) & 0.8653 & 0.9877 & 0.2619 & 0.0225 & -0.0064 & 0.0314 & 0.0064 \\
+aptos & coral & FP32 + extra finetune & 0.8542 & 0.9960 & 0.3793 & 0.0254 & -0.0076 & 0.0518 & 0.0076 \\
+aptos & coral & PTQ INT8 & 0.8450 & 0.9852 & 0.3965 & 0.0281 & -0.0060 & 0.0650 & 0.0060 \\
+aptos & coral & QAT INT8 (A0 standard) & 0.8513 & 0.9926 & 0.3706 & 0.0405 & -0.0118 & 0.0741 & 0.0118 \\
+aptos & coral & QAT + distance (A1) & 0.8395 & 0.9789 & 0.4075 & 0.0431 & -0.0122 & 0.0960 & 0.0122 \\
+aptos & coral & QAT + guard (A2) & 0.8468 & 0.9873 & 0.4029 & 0.0394 & -0.0017 & 0.0882 & 0.0017 \\
+aptos & coral & ODG-QAT (A3 full) & 0.8476 & 0.9883 & 0.4006 & 0.0416 & -0.0061 & 0.0919 & 0.0061 \\
+aptos & corn & FP32 + extra finetune & 0.8873 & 0.9937 & 0.2310 & 0.0152 & -0.0070 & 0.0268 & 0.0070 \\
+aptos & corn & PTQ INT8 & 0.8864 & 0.9927 & 0.2365 & 0.0150 & -0.0093 & 0.0296 & 0.0093 \\
+aptos & corn & QAT INT8 (A0 standard) & 0.8820 & 0.9877 & 0.2428 & 0.0207 & -0.0102 & 0.0409 & 0.0102 \\
+\bottomrule
+\end{tabular}
+\end{table}

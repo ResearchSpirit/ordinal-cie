@@ -1,0 +1,14 @@
+{
+  "figure": "fig1_concept",
+  "png": "fig1_concept.png",
+  "pdf": "fig1_concept.pdf",
+  "caption": "Conceptual argument. On an ordered label set a binary disagreement indicator collapses four materially different compression outcomes into one bit; O-CIE recovers the magnitude and the signed shift recovers the direction.",
+  "purpose": "Conceptual framework: FP32 -> compression -> occurrence / magnitude / direction / harm. Orients the reader before any number.",
+  "source_table": "",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T06:41:13Z"
+}

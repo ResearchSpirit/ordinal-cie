@@ -1,0 +1,14 @@
+{
+  "figure": "fig7_odg_ablation",
+  "png": "fig7_odg_ablation.png",
+  "pdf": "fig7_odg_ablation.pdf",
+  "caption": "Ablation of the ODG-QAT objective. Bars are means over seeds; error bars are the between-seed SD.",
+  "purpose": "RQ3: the A0-A3 ablation, isolating the contribution of the distance term and of the margin guard.",
+  "source_table": "tables/csv/table5_odg_ablation.csv",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T06:41:20Z"
+}

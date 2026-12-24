@@ -1,0 +1,14 @@
+{
+  "figure": "fig4a_sdi_forest",
+  "png": "fig4a_sdi_forest.png",
+  "pdf": "fig4a_sdi_forest.pdf",
+  "caption": "SDI per dataset, head and compression condition, with 95% cluster-bootstrap confidence intervals.",
+  "purpose": "",
+  "source_table": "",
+  "dpi": 300,
+  "paper_required": true,
+  "config_hash": "637c06308f5c",
+  "run_mode": "PAPER",
+  "provisional": false,
+  "generated_at": "2026-12-24T06:41:15Z"
+}

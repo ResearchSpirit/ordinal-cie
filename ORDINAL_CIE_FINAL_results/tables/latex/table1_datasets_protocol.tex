@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Ordinal datasets and experimental protocol. The majority grade is computed from TRAIN labels only and is the reference grade \$m\$ used by the Majority Attraction Index.}
+\label{tab:datasets}
+\begin{tabular}{llrrrrrrrll}
+\toprule
+Dataset & Domain & N & K & Train & Val & Test & Majority grade (train) & Imbalance ratio & Backbone & Split type \\
+\midrule
+adience & Facial age-group estimation & 17516 & 8 & 11390 & 2612 & 3514 & 4 & 6.12 & resnet18 & subject-exclusive \\
+aesthetics & Photographic aesthetic quality & 12779 & 5 & 8182 & 2079 & 2518 & 2 & 281.89 & resnet18 & photographer-exclusive \\
+aptos & Diabetic-retinopathy severity grading & 3662 & 5 & 2380 & 549 & 733 & 0 & 9.35 & resnet18 & duplicate-exclusive \\
+\bottomrule
+\end{tabular}
+\end{table}
