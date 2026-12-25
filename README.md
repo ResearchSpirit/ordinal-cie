@@ -20,12 +20,13 @@ how far predictions move on an ordered scale, in which direction, and whether th
 
 | Path | Content |
 |---|---|
-| `final_notebook_v2.ipynb` | The full experiment, for Google Colab |
-| `final_notebook_v2_run.ipynb` | The same notebook with its outputs. "Run all" was pressed again after the run had finished, so its last cells show the message that the test set is locked. The results were saved before that and are not affected. |
+| `notebooks/final_notebook_v2.ipynb` | The full experiment, for Google Colab |
+| `notebooks/final_notebook_v2_run.ipynb` | The same notebook with its outputs. "Run all" was pressed again after the run had finished, so its last cells show the message that the test set is locked. The results were saved before that and are not affected. |
 | `ORDINAL_CIE_FINAL_results/` | Validation and test predictions, splits, configurations, metrics and statistics |
 | `ORDINAL_CIE_FINAL_results/camera_ready.py` | Computes the paper statistics from the stored predictions |
 | `ORDINAL_CIE_FINAL_results/camera_ready/` | Output of that script, one CSV file per table or figure |
 | `analysis/make_paper_assets.py` | Draws the figures and builds the table rows from these CSV files |
+| `requirements.txt` | Python packages needed to reproduce the paper numbers |
 | `REFERENCES.md` | The 28 references of the paper with links to each work |
 
 Model weights, training-set predictions and the original label files are not included. The file
@@ -36,7 +37,7 @@ Model weights, training-set predictions and the original label files are not inc
 No GPU or image data is needed. This takes a few minutes on a laptop.
 
 ```bash
-pip install numpy pandas scipy matplotlib statsmodels==0.15.0
+pip install -r requirements.txt
 python ORDINAL_CIE_FINAL_results/camera_ready.py ORDINAL_CIE_FINAL_results
 python analysis/make_paper_assets.py
 ```
@@ -51,7 +52,7 @@ frozen before the test set was opened.
 ## Repeat the training
 
 1. Accept the rules of the Kaggle competition `aptos2019-blindness-detection`.
-2. Open `final_notebook_v2.ipynb` in Google Colab and select a T4 GPU.
+2. Open `notebooks/final_notebook_v2.ipynb` in Google Colab and select a T4 GPU.
 3. Add the Colab secret `KAGGLE_API_TOKEN` and allow notebook access. Never paste the token into a cell.
 4. Keep about 10 GB free in Google Drive and choose *Run all*. If Colab disconnects, choose *Run all* again.
 
